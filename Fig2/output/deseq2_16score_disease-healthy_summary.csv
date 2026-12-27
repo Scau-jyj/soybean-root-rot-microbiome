@@ -1,0 +1,7 @@
+"kingdom","niche","contrast","n_tested","n_significant","n_healthy_enriched","n_disease_enriched"
+"16S","Rhizosphere","Healthy_vs_B",784,53,4,49
+"16S","Rhizosphere","Healthy_vs_BG",628,67,1,66
+"16S","Rhizosphere","Healthy_vs_G",681,26,0,26
+"16S","Root","Healthy_vs_B",647,88,11,77
+"16S","Root","Healthy_vs_BG",636,116,6,110
+"16S","Root","Healthy_vs_G",678,65,8,57

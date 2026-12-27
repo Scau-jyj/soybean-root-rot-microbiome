@@ -1,0 +1,164 @@
+﻿"niche","tag","Genus","ASV_number","ASVs","mean_log2FC","min_P.adj","DESeq2_direction","LEfSe_group","LEfSe_direction","LEfSe_LDA","LEfSe_P","LEfSe_sig"
+"Rhizosphere","G","Chryseobacterium",2,"ASV_605;ASV_82",20.901880012098,3.04184480550702e-10,"Disease enriched",,,,,
+"Rhizosphere","G","ANPR group",1,"ASV_190",5.75764699309493,0.0228392917347694,"Disease enriched",,,,,
+"Rhizosphere","G","BCP group",1,"ASV_73",5.50570503482973,0.0331126654603524,"Disease enriched",,,,,
+"Rhizosphere","G","Curtobacterium",1,"ASV_425",5.61652370253479,0.0120316701711761,"Disease enriched",,,,,
+"Rhizosphere","G","Enterobacter",1,"ASV_4",3.76521669640972,0.0258863967295429,"Disease enriched",,,,,
+"Rhizosphere","G","Falsirhodobacter",1,"ASV_1481",5.22537089686553,0.03807701922797,"Disease enriched",,,,,
+"Rhizosphere","G","Jatrophihabitans",1,"ASV_940",5.45017029503301,5.66504270519664e-5,"Disease enriched",,,,,
+"Rhizosphere","G","Novosphingobium",1,"ASV_187",3.73119691611989,0.030083486428919,"Disease enriched",,,,,
+"Rhizosphere","G","Ochrobactrum",1,"ASV_83",3.38447306925338,0.030083486428919,"Disease enriched","G","diseased_G_enriched",3.066952968391496,0.004849290799042049,TRUE
+"Rhizosphere","G","Pseudarthrobacter",1,"ASV_218",4.101186803866,0.0163061674728699,"Disease enriched","G","diseased_G_enriched",2.75564132634582,0.02792436900673803,TRUE
+"Rhizosphere","G","Pseudomonas",1,"ASV_871",21.2102084269025,2.0263130086945e-9,"Disease enriched",,,,,
+"Rhizosphere","G","Rhodococcus",1,"ASV_150",5.25348853735451,0.0129497558526253,"Disease enriched","G","diseased_G_enriched",2.309734975630648,0.006464895230892412,TRUE
+"Rhizosphere","G","Sinomonas",1,"ASV_184",6.41645242345975,0.0101726850046171,"Disease enriched",,,,,
+"Rhizosphere","G","Sphingobacterium",1,"ASV_528",6.76411737416602,9.74929084274464e-4,"Disease enriched",,,,,
+"Rhizosphere","B","Flavobacterium",5,"ASV_172;ASV_179;ASV_29;ASV_357;ASV_56",11.564685864767789,2.90515480147456e-14,"Disease enriched",,,,,
+"Rhizosphere","B","BCP group",3,"ASV_31;ASV_35;ASV_85",5.722386259722167,2.34803929530226e-5,"Disease enriched","B","diseased_B_enriched",4.252595952281395,0.02385640123309792,TRUE
+"Rhizosphere","B","Chryseobacterium",3,"ASV_159;ASV_221;ASV_82",12.935792851583438,1.51279351426389e-18,"Disease enriched","B","diseased_B_enriched",4.123379221416506,0.0025747149488158753,TRUE
+"Rhizosphere","B","Sphingobacterium",3,"ASV_177;ASV_202;ASV_528",5.579461313635236,0.00456982140421198,"Disease enriched","B","diseased_B_enriched",3.6876941979869224,0.0030349148317492087,TRUE
+"Rhizosphere","B","Herbaspirillum",2,"ASV_28;ASV_72",6.57236943708979,0.00439023156616341,"Disease enriched","B","diseased_B_enriched",3.211415286035747,0.0021717954434175572,TRUE
+"Rhizosphere","B","Jatrophihabitans",2,"ASV_1023;ASV_940",-0.9070843588131852,0.00256146040761986,"Disease enriched;Healthy enriched","No","healthy_enriched",3.249542467739175,0.011926126980295647,TRUE
+"Rhizosphere","B","Microbacterium",2,"ASV_123;ASV_642",5.58611922738093,2.29528930662828e-4,"Disease enriched",,,,,
+"Rhizosphere","B","Novosphingobium",2,"ASV_100;ASV_88",3.721809042455015,0.0315275004979688,"Disease enriched",,,,,
+"Rhizosphere","B","ANPR group",1,"ASV_190",8.21867852738597,2.46781909795785e-9,"Disease enriched",,,,,
+"Rhizosphere","B","Brevundimonas",1,"ASV_239",5.52754515690167,0.03105609324233,"Disease enriched",,,,,
+"Rhizosphere","B","Catenulispora",1,"ASV_249",4.290700858082,0.039242257297826,"Disease enriched",,,,,
+"Rhizosphere","B","Gemmatimonas",1,"ASV_617",5.85747786905743,9.54547307086604e-4,"Disease enriched",,,,,
+"Rhizosphere","B","Leifsonia",1,"ASV_105",5.91175879055903,8.22161459565903e-5,"Disease enriched",,,,,
+"Rhizosphere","B","Marmoricola",1,"ASV_148",-2.12934394663375,0.039242257297826,"Healthy enriched","No","healthy_enriched",3.217559495075401,0.03496141080628988,TRUE
+"Rhizosphere","B","Methylobacterium-Methylorubrum",1,"ASV_323",4.82812473188374,0.0295412112643739,"Disease enriched",,,,,
+"Rhizosphere","B","Ochrobactrum",1,"ASV_83",3.37832064203851,1.02974289073064e-4,"Disease enriched","B","diseased_B_enriched",3.31256307418274,0.01691240503469178,TRUE
+"Rhizosphere","B","Pandoraea",1,"ASV_230",5.87457522848206,0.00335204758592816,"Disease enriched","B","diseased_B_enriched",2.7992501403651064,0.0019208977876168452,TRUE
+"Rhizosphere","B","Pseudorhodoferax",1,"ASV_183",3.83916549632243,0.0233016591010555,"Disease enriched","B","diseased_B_enriched",3.160337285397945,0.046998370102758785,TRUE
+"Rhizosphere","B","Rhodococcus",1,"ASV_150",5.55514483147953,0.00256146040761986,"Disease enriched","B","diseased_B_enriched",2.630727824148974,0.004137795034708699,TRUE
+"Rhizosphere","B","Sphingomonas",1,"ASV_271",5.92835029765707,0.0273336568392631,"Disease enriched",,,,,
+"Rhizosphere","BG","Flavobacterium",10,"ASV_151;ASV_164;ASV_179;ASV_232;ASV_283;ASV_357;ASV_520;ASV_56;ASV_562;ASV_593",11.332099302943588,5.20899066390009e-18,"Disease enriched",,,,,
+"Rhizosphere","BG","Sphingobacterium",5,"ASV_177;ASV_202;ASV_213;ASV_263;ASV_528",5.437306823730396,4.89990918542726e-9,"Disease enriched","BG","diseased_BG_enriched",3.3419599152711403,0.009431410528869436,TRUE
+"Rhizosphere","BG","Chryseobacterium",4,"ASV_159;ASV_54;ASV_570;ASV_82",14.614601324184477,7.09695640464647e-19,"Disease enriched","BG","diseased_BG_enriched",4.1963348429426395,0.02441033787049776,TRUE
+"Rhizosphere","BG","Novosphingobium",4,"ASV_100;ASV_187;ASV_309;ASV_88",5.223560852513407,5.23165612387817e-5,"Disease enriched",,,,,
+"Rhizosphere","BG","BCP group",3,"ASV_31;ASV_35;ASV_85",10.635823979416115,1.66700999237193e-30,"Disease enriched",,,,,
+"Rhizosphere","BG","Delftia",2,"ASV_212;ASV_86",12.507187613981495,1.81010333571769e-10,"Disease enriched",,,,,
+"Rhizosphere","BG","Enterobacter",2,"ASV_11;ASV_97",6.950489940480885,0.00569176449127659,"Disease enriched",,,,,
+"Rhizosphere","BG","Exiguobacterium",2,"ASV_119;ASV_229",5.915494725996915,0.0239226915604332,"Disease enriched","BG","diseased_BG_enriched",3.221384370223309,0.015891683317452096,TRUE
+"Rhizosphere","BG","Herbaspirillum",2,"ASV_28;ASV_72",6.58113400211335,9.79675384909306e-4,"Disease enriched","BG","diseased_BG_enriched",3.1752561439904627,0.002386250052280918,TRUE
+"Rhizosphere","BG","Klebsiella",2,"ASV_21;ASV_348",16.244984256499535,4.41933240134441e-17,"Disease enriched",,,,,
+"Rhizosphere","BG","Ochrobactrum",2,"ASV_128;ASV_83",2.751386567132045,0.00295526692362563,"Disease enriched","BG","diseased_BG_enriched",3.172493658676149,0.009087303191770877,TRUE
+"Rhizosphere","BG","ANPR group",1,"ASV_190",7.3132371919117,1.10225892506281e-9,"Disease enriched",,,,,
+"Rhizosphere","BG","Acidovorax",1,"ASV_260",6.89836060698765,0.0463682295176304,"Disease enriched","BG","diseased_BG_enriched",2.579603249050033,0.02846915999957753,TRUE
+"Rhizosphere","BG","Comamonas",1,"ASV_61",3.64872164284822,0.00265676183117422,"Disease enriched",,,,,
+"Rhizosphere","BG","Erwinia",1,"ASV_50",7.65058319970801,0.0181225415826233,"Disease enriched",,,,,
+"Rhizosphere","BG","Leifsonia",1,"ASV_105",3.75623490102225,0.0158909318815716,"Disease enriched",,,,,
+"Rhizosphere","BG","Pandoraea",1,"ASV_230",6.65404109894078,0.00785668050859988,"Disease enriched","BG","diseased_BG_enriched",2.528510573500662,0.018946159484661582,TRUE
+"Rhizosphere","BG","Pseudomonas",1,"ASV_47",23.3854122800809,1.21136730709574e-11,"Disease enriched",,,,,
+"Rhizosphere","BG","Pseudorhodoferax",1,"ASV_183",3.52850419767622,0.0268977133210009,"Disease enriched",,,,,
+"Rhizosphere","BG","Rhodococcus",1,"ASV_150",5.16447902046768,0.0366418030599888,"Disease enriched",,,,,
+"Rhizosphere","BG","Shinella",1,"ASV_185",3.12989152318751,0.047078406688091,"Disease enriched",,,,,
+"Rhizosphere","BG","Sphingomonas",1,"ASV_195",5.5702938761787,0.0337444004211093,"Disease enriched","No","healthy_enriched",4.100331230504512,0.034293721036492836,TRUE
+"Root","G","Flavobacterium",7,"ASV_149;ASV_232;ASV_261;ASV_29;ASV_308;ASV_45;ASV_81",5.954649181592465,6.89412904297712e-16,"Disease enriched;Healthy enriched",,,,,
+"Root","G","Novosphingobium",6,"ASV_187;ASV_241;ASV_454;ASV_467;ASV_676;ASV_88",8.491161445156017,3.5702847976486e-11,"Disease enriched","G","diseased_G_enriched",3.8205548709029244,0.03110611441044034,TRUE
+"Root","G","BCP group",5,"ASV_193;ASV_440;ASV_470;ASV_648;ASV_73",2.751043061576082,2.00912005805471e-12,"Disease enriched;Healthy enriched","G","diseased_G_enriched",3.9717709034565303,0.019717051132267616,TRUE
+"Root","G","ANPR group",4,"ASV_143;ASV_208;ASV_278;ASV_695",5.455498778298567,0.00308877203042621,"Disease enriched","G","diseased_G_enriched",4.386654312050409,0.0042415059374084725,TRUE
+"Root","G","Chryseobacterium",3,"ASV_54;ASV_63;ASV_82",7.538564792307234,1.82066308334016e-23,"Disease enriched;Healthy enriched",,,,,
+"Root","G","Sphingomonas",3,"ASV_195;ASV_571;ASV_78",4.804019422034173,3.42698970621658e-6,"Disease enriched","G","diseased_G_enriched",3.543270895714884,1.5464107977859664e-4,TRUE
+"Root","G","Microbacterium",2,"ASV_123;ASV_935",4.926893276029085,0.00268826365047478,"Disease enriched","G","diseased_G_enriched",3.3502783307610735,0.0015371463576341112,TRUE
+"Root","G","Promicromonospora",2,"ASV_325;ASV_857",21.89622355655765,4.26967434473011e-20,"Disease enriched","G","diseased_G_enriched",3.868456565461579,0.014568299878024344,TRUE
+"Root","G","Stenotrophomonas",2,"ASV_281;ASV_64",4.775590377993835,0.0377489049536147,"Disease enriched","G","diseased_G_enriched",3.090700335410323,8.051520753203295e-4,TRUE
+"Root","G","Streptomyces",2,"ASV_139;ASV_619",4.622982695092714,0.00815623989319571,"Disease enriched",,,,,
+"Root","G","Acidovorax",1,"ASV_260",22.2782960975245,7.22484650994423e-16,"Disease enriched","G","diseased_G_enriched",2.6121501638559215,0.03782151341109058,TRUE
+"Root","G","Actinoplanes",1,"ASV_1485",-6.73096202856355,0.0280058679160274,"Healthy enriched",,,,,
+"Root","G","Asticcacaulis",1,"ASV_718",6.61045727840769,0.00529016759159893,"Disease enriched",,,,,
+"Root","G","Bradyrhizobium",1,"ASV_1",-2.96919095808536,6.95548762661318e-9,"Healthy enriched",,,,,
+"Root","G","Brevundimonas",1,"ASV_861",4.82302570804024,0.0364335627209032,"Disease enriched","G","diseased_G_enriched",2.358676192370191,0.0021813416828866867,TRUE
+"Root","G","Devosia",1,"ASV_1100",6.03283906266568,0.00815623989319571,"Disease enriched",,,,,
+"Root","G","Duganella",1,"ASV_324",7.00246379166073,0.003619639450918,"Disease enriched",,,,,
+"Root","G","Ensifer",1,"ASV_525",6.88942345540514,0.0377489049536147,"Disease enriched",,,,,
+"Root","G","Hyphomicrobium",1,"ASV_504",6.56929117531938,0.019881607212842,"Disease enriched",,,,,
+"Root","G","Lactococcus",1,"ASV_34",-7.12724659831725,1.75413044949832e-4,"Healthy enriched","No","healthy_enriched",3.050063398869578,3.0231400425640266e-6,TRUE
+"Root","G","Methylophilus",1,"ASV_282",3.58394414025458,0.0321369178374406,"Disease enriched","G","diseased_G_enriched",2.5200388180124818,0.0018375519938299992,TRUE
+"Root","G","Nordella",1,"ASV_939",5.70292401657766,0.0280058679160274,"Disease enriched",,,,,
+"Root","G","Pseudomonas",1,"ASV_26",21.7028914141483,1.86888489767756e-10,"Disease enriched",,,,,
+"Root","G","Pseudoxanthomonas",1,"ASV_350",4.45576048687051,0.0302893091898212,"Disease enriched","G","diseased_G_enriched",2.422185260405205,5.979293834514069e-4,TRUE
+"Root","G","Rhizobacter",1,"ASV_215",7.79631070186809,2.55864106252705e-8,"Disease enriched","G","diseased_G_enriched",2.438140647544792,0.02501142932581464,TRUE
+"Root","G","Rhodococcus",1,"ASV_150",4.09196229896147,5.16442887228187e-4,"Disease enriched","G","diseased_G_enriched",2.861255764610314,4.6983327578013464e-4,TRUE
+"Root","G","Roseomonas",1,"ASV_791",4.10290075560421,0.0134401863101303,"Disease enriched","G","diseased_G_enriched",2.1818143575559685,0.0030535843998119325,TRUE
+"Root","G","Sphingobium",1,"ASV_592",6.53697831282708,0.0152712109918422,"Disease enriched",,,,,
+"Root","G","Sphingopyxis",1,"ASV_99",2.52752480169068,1.00557259775831e-5,"Disease enriched","G","diseased_G_enriched",2.8960859543915993,4.323109020023972e-4,TRUE
+"Root","B","Flavobacterium",20,"ASV_144;ASV_149;ASV_151;ASV_164;ASV_172;ASV_182;ASV_232;ASV_261;ASV_283;ASV_29;ASV_308;ASV_327;ASV_357;ASV_421;ASV_45;ASV_520;ASV_56;ASV_562;ASV_67;ASV_81",12.98934570001529,1.85136007073864e-27,"Disease enriched;Healthy enriched","B","diseased_B_enriched",4.509718108713305,0.00156041012207844,TRUE
+"Root","B","Chryseobacterium",5,"ASV_110;ASV_406;ASV_54;ASV_63;ASV_82",15.218095830892313,5.62087314372999e-29,"Disease enriched;Healthy enriched",,,,,
+"Root","B","Novosphingobium",5,"ASV_187;ASV_454;ASV_469;ASV_88;ASV_933",3.491418980473322,2.81428495010449e-4,"Disease enriched;Healthy enriched",,,,,
+"Root","B","ANPR group",2,"ASV_289;ASV_40",12.19284548855152,7.00910650017812e-12,"Disease enriched",,,,,
+"Root","B","Bradyrhizobium",2,"ASV_250;ASV_664",-16.163141271211877,2.17758990227648e-18,"Healthy enriched",,,,,
+"Root","B","Brevundimonas",2,"ASV_239;ASV_461",7.32599946909794,4.82882746404588e-5,"Disease enriched","B","diseased_B_enriched",3.4521894744641406,0.003175390504720311,TRUE
+"Root","B","Enterobacter",2,"ASV_11;ASV_4",3.865394399908045,0.0280804342726344,"Disease enriched","B","diseased_B_enriched",3.881856383509516,0.020829818269607166,TRUE
+"Root","B","Massilia",2,"ASV_475;ASV_480",9.26591992982585,1.35079745341107e-15,"Disease enriched;Healthy enriched","No","healthy_enriched",3.5901690791148386,0.013883152779274934,TRUE
+"Root","B","Methylophilus",2,"ASV_282;ASV_591",5.44171886059892,0.01594313382514,"Disease enriched","B","diseased_B_enriched",2.8839613267791164,0.01453103491683799,TRUE
+"Root","B","Sphingomonas",2,"ASV_131;ASV_195",4.146122088191245,0.00411604566540774,"Disease enriched",,,,,
+"Root","B","Acidovorax",1,"ASV_260",25.6133196474613,2.40723632217458e-29,"Disease enriched","B","diseased_B_enriched",3.058266266998245,0.007092895552311838,TRUE
+"Root","B","Altererythrobacter",1,"ASV_473",21.9304861112407,1.61328077488439e-11,"Disease enriched","B","diseased_B_enriched",2.683242610179334,0.038997578533614304,TRUE
+"Root","B","Asticcacaulis",1,"ASV_650",5.44554173560026,0.0157869096427014,"Disease enriched",,,,,
+"Root","B","BCP group",1,"ASV_470",-22.9506371116046,9.64264540520646e-13,"Healthy enriched",,,,,
+"Root","B","Cellvibrio",1,"ASV_586",23.989771546681,1.78576346925975e-19,"Disease enriched",,,,,
+"Root","B","Comamonas",1,"ASV_61",2.54531994279951,0.00458790002847526,"Disease enriched","B","diseased_B_enriched",2.8215639212455077,0.00892547446212121,TRUE
+"Root","B","Cupriavidus",1,"ASV_430",9.4024161103191,0.00875407015298381,"Disease enriched",,,,,
+"Root","B","Delftia",1,"ASV_212",23.6488315534571,2.98346901221639e-13,"Disease enriched",,,,,
+"Root","B","Diaphorobacter",1,"ASV_298",6.81634731188414,0.00804898842875013,"Disease enriched","B","diseased_B_enriched",2.258439195563384,0.022601190099631557,TRUE
+"Root","B","Duganella",1,"ASV_324",6.92789672884431,0.0483302043203543,"Disease enriched",,,,,
+"Root","B","Herbaspirillum",1,"ASV_277",5.92783813109082,0.0100512501513169,"Disease enriched","B","diseased_B_enriched",3.663917821327186,0.01890894361602422,TRUE
+"Root","B","Intrasporangium",1,"ASV_697",-2.85505798645358,0.00207693580379433,"Healthy enriched","No","healthy_enriched",3.3761724325477562,0.002192851199974244,TRUE
+"Root","B","Kaistia",1,"ASV_594",7.6438789922359,0.0363077869939703,"Disease enriched","B","diseased_B_enriched",2.8145866560733284,2.995992300999352e-4,TRUE
+"Root","B","Microbacterium",1,"ASV_123",4.42705594469309,4.12069156153175e-4,"Disease enriched","B","diseased_B_enriched",3.4038139353434493,0.004210436719698294,TRUE
+"Root","B","Nocardioides",1,"ASV_580",-4.78115376684672,0.00134702480452535,"Healthy enriched","No","healthy_enriched",3.3644217517087514,3.640160907411402e-4,TRUE
+"Root","B","Ochrobactrum",1,"ASV_83",2.13939622666545,2.98989446792295e-4,"Disease enriched",,,,,
+"Root","B","Paenibacillus",1,"ASV_1057",21.7693169331535,1.62559542987136e-14,"Disease enriched",,,,,
+"Root","B","Pandoraea",1,"ASV_230",9.83452111563555,1.20112435677091e-10,"Disease enriched",,,,,
+"Root","B","Pseudomonas",1,"ASV_199",9.10197993289327,3.97852374467415e-5,"Disease enriched",,,,,
+"Root","B","Pseudoxanthomonas",1,"ASV_350",5.81893696207716,9.35175719042872e-4,"Disease enriched","B","diseased_B_enriched",2.503051544862365,0.002860908222931902,TRUE
+"Root","B","Rhizobacter",1,"ASV_215",23.5240030799626,3.26170507451921e-15,"Disease enriched",,,,,
+"Root","B","Rhodococcus",1,"ASV_150",3.5925669647757,0.00826391555443674,"Disease enriched","B","diseased_B_enriched",2.670078665425195,0.0014772013050357692,TRUE
+"Root","B","Shinella",1,"ASV_185",2.354251772042,0.021801761052968,"Disease enriched","B","diseased_B_enriched",3.0864714584424027,0.020907891000253226,TRUE
+"Root","B","Sphingobium",1,"ASV_592",24.0613839203612,1.48971944081691e-19,"Disease enriched",,,,,
+"Root","B","Sphingopyxis",1,"ASV_99",2.86934731568714,0.00409607188914601,"Disease enriched","B","diseased_B_enriched",2.749634387331012,0.044602312691226206,TRUE
+"Root","B","Stenotrophomonas",1,"ASV_64",5.28352260500679,0.00228868033379108,"Disease enriched",,,,,
+"Root","B","Streptomyces",1,"ASV_619",6.44391690695404,0.0153079133116839,"Disease enriched",,,,,
+"Root","BG","Flavobacterium",11,"ASV_164;ASV_172;ASV_203;ASV_232;ASV_261;ASV_283;ASV_29;ASV_45;ASV_581;ASV_593;ASV_67",15.449367127680873,4.21266503075792e-33,"Disease enriched","BG","diseased_BG_enriched",3.9402768310316945,0.025920214076691137,TRUE
+"Root","BG","Novosphingobium",8,"ASV_187;ASV_216;ASV_241;ASV_441;ASV_454;ASV_469;ASV_585;ASV_88",7.32619186006164,7.87013334842438e-34,"Disease enriched",,,,,
+"Root","BG","Pantoea",7,"ASV_1017;ASV_170;ASV_201;ASV_292;ASV_420;ASV_48;ASV_71",14.594869837119388,1.46849822336938e-34,"Disease enriched","BG","diseased_BG_enriched",4.150421422008095,0.002661494424092714,TRUE
+"Root","BG","Chryseobacterium",4,"ASV_221;ASV_54;ASV_570;ASV_68",20.268023018521355,6.20733570956287e-35,"Disease enriched",,,,,
+"Root","BG","Pseudomonas",4,"ASV_14;ASV_141;ASV_199;ASV_26",10.953622772091885,2.58086719256949e-29,"Disease enriched",,,,,
+"Root","BG","ANPR group",3,"ASV_278;ASV_393;ASV_554",16.453951936721605,3.40322071478975e-17,"Disease enriched",,,,,
+"Root","BG","BCP group",3,"ASV_16;ASV_240;ASV_440",15.98687888668073,1.23054592755463e-24,"Disease enriched",,,,,
+"Root","BG","Comamonas",3,"ASV_242;ASV_370;ASV_61",6.243057435424539,0.00613349137955993,"Disease enriched",,,,,
+"Root","BG","Exiguobacterium",3,"ASV_119;ASV_229;ASV_316",18.418597511393212,6.71068197763479e-42,"Disease enriched","BG","diseased_BG_enriched",3.744182391504267,0.0014664128434035072,TRUE
+"Root","BG","Sphingobacterium",3,"ASV_202;ASV_213;ASV_263",5.117755676388843,0.00814149138513496,"Disease enriched","BG","diseased_BG_enriched",2.703986860899393,8.762463841186188e-4,TRUE
+"Root","BG","Stenotrophomonas",3,"ASV_281;ASV_452;ASV_64",11.698469211400397,6.6192852918107e-33,"Disease enriched","BG","diseased_BG_enriched",3.2073708409393276,2.4036438472682263e-4,TRUE
+"Root","BG","Devosia",2,"ASV_166;ASV_869",4.88746560358497,0.00201400298930561,"Disease enriched",,,,,
+"Root","BG","Enterobacter",2,"ASV_11;ASV_4",4.2725538531891205,4.32528914996806e-4,"Disease enriched","BG","diseased_BG_enriched",4.031037444366722,0.038624645982729584,TRUE
+"Root","BG","Klebsiella",2,"ASV_104;ASV_21",25.1605869585302,1.22102355719055e-29,"Disease enriched","BG","diseased_BG_enriched",4.0298180905517516,0.009646788888689348,TRUE
+"Root","BG","Massilia",2,"ASV_475;ASV_779",8.764605024532315,9.6855116245692e-15,"Disease enriched;Healthy enriched",,,,,
+"Root","BG","Microbacterium",2,"ASV_188;ASV_66",3.1505067859887648,5.95300775139619e-10,"Disease enriched","BG","diseased_BG_enriched",3.5110845082273174,0.011751370748271596,TRUE
+"Root","BG","Mycobacterium",2,"ASV_222;ASV_432",2.429857537906205,0.0197270687260979,"Disease enriched",,,,,
+"Root","BG","Ochrobactrum",2,"ASV_128;ASV_83",2.87525556830055,1.39298345319077e-5,"Disease enriched","BG","diseased_BG_enriched",2.9336298335116546,0.028459736916310607,TRUE
+"Root","BG","Paenibacillus",2,"ASV_527;ASV_624",-10.120116926820446,3.97182392713098e-17,"Disease enriched;Healthy enriched",,,,,
+"Root","BG","Shinella",2,"ASV_185;ASV_93",2.3088592754296453,1.13894825506119e-4,"Disease enriched","BG","diseased_BG_enriched",3.263534249641141,0.04087153408900609,TRUE
+"Root","BG","Acidovorax",1,"ASV_260",8.40228083929806,2.01786814191782e-4,"Disease enriched","BG","diseased_BG_enriched",2.51326047626032,0.009646788888689348,TRUE
+"Root","BG","Bacillus",1,"ASV_418",24.7928158884037,1.78650683492464e-17,"Disease enriched","No","healthy_enriched",2.939017301785044,0.028459736916310607,TRUE
+"Root","BG","Bdellovibrio",1,"ASV_960",7.18900236874235,0.0010057555201268,"Disease enriched",,,,,
+"Root","BG","Brevundimonas",1,"ASV_461",4.6561059062145,0.00626377700382973,"Disease enriched","BG","diseased_BG_enriched",2.462115469608179,0.0032186183751905188,TRUE
+"Root","BG","Cupriavidus",1,"ASV_411",24.0710666441703,2.62197378556928e-12,"Disease enriched",,,,,
+"Root","BG","Ensifer",1,"ASV_525",22.4524266928195,8.27502906333392e-11,"Disease enriched",,,,,
+"Root","BG","Iamia",1,"ASV_890",7.76208344252138,3.24106281676994e-5,"Disease enriched",,,,,
+"Root","BG","Intrasporangium",1,"ASV_697",-2.6266442825978,0.0107624870903304,"Healthy enriched","No","healthy_enriched",3.443565916672574,1.9569232510713235e-4,TRUE
+"Root","BG","Lechevalieria",1,"ASV_288",2.50136396049892,0.0427472181771155,"Disease enriched",,,,,
+"Root","BG","Methylophilus",1,"ASV_282",4.35837073635057,0.0115306051945785,"Disease enriched","BG","diseased_BG_enriched",2.5880559744378475,0.0038728254242187373,TRUE
+"Root","BG","Nakamurella",1,"ASV_706",4.2196675268761,0.00322905274217114,"Disease enriched",,,,,
+"Root","BG","Nocardioides",1,"ASV_687",-2.58754173924109,0.0486643724779027,"Healthy enriched","No","healthy_enriched",3.284821326642694,8.910275546460138e-4,TRUE
+"Root","BG","Pandoraea",1,"ASV_230",24.8635994088756,1.21631219618237e-29,"Disease enriched",,,,,
+"Root","BG","Phenylobacterium",1,"ASV_1171",6.42327260365427,0.00222328678289572,"Disease enriched","No","healthy_enriched",3.7955516227869435,7.812180476550846e-4,TRUE
+"Root","BG","Pseudoxanthomonas",1,"ASV_350",6.24424219110683,3.15557664478152e-8,"Disease enriched","BG","diseased_BG_enriched",2.5671872953859434,4.904872678506061e-4,TRUE
+"Root","BG","Rhizobacter",1,"ASV_215",7.31141074582122,3.71803401052088e-4,"Disease enriched",,,,,
+"Root","BG","Rhodococcus",1,"ASV_150",6.02848753477031,8.65922715584214e-8,"Disease enriched","BG","diseased_BG_enriched",3.2722479497974266,3.0748682309032977e-4,TRUE
+"Root","BG","Serratia",1,"ASV_39",7.5836153863687,0.011023771070784,"Disease enriched",,,,,
+"Root","BG","Sphingobium",1,"ASV_262",3.19696530033159,0.010498187640576,"Disease enriched",,,,,
+"Root","BG","Sphingomonas",1,"ASV_78",3.16278106464565,3.22773335106062e-10,"Disease enriched",,,,,
+"Root","BG","Sphingopyxis",1,"ASV_99",3.23882690082458,1.71927102704834e-6,"Disease enriched","BG","diseased_BG_enriched",2.9777952655805127,7.812180476550846e-4,TRUE
