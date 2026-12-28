@@ -1,0 +1,78 @@
+k__Fungi.p__Ascomycota.c__Dothideomycetes	5.929223542776261	No	5.003732031856736	0.03471060502620597
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Capnodiales	5.892299205627243	No	5.292001069971334	0.0002606997332057379
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Pleosporales	5.419470823299958	G	4.970856832080982	0.002072861380808481
+k__Fungi.p__Ascomycota.c__Sordariomycetes	5.229767255500724	G	4.81616590868077	0.008299215995280761
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales	5.159055656733178	G	4.753578101188004	0.017516491600222797
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Capnodiales.f__Cladosporiaceae	5.697553793077089	No	5.205574629778259	0.0003091388715074967
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Capnodiales.f__Cladosporiaceae.g__Cladosporium	5.697553793077089	No	5.205581082840638	0.0003091388715074967
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Pleosporales.f__Pleosporaceae	5.308005521291195	G	4.877044039170201	0.007282499695083788
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Pleosporales.f__Pleosporaceae.g__Alternaria	5.302145850245647	G	4.868912729990993	0.008299215995280761
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Bionectriaceae	4.708530337036306	G	4.343345725774724	0.004224510046678059
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Bionectriaceae.g__Clonostachys	4.708418198355839	G	4.3432465380953325	0.004849290799042049
+k__Fungi.p__Basidiomycota.c__Tremellomycetes	4.7275241668124	G	4.368229023000061	0.008299215995280761
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Nectriaceae	4.900346737452474	G	4.487527215265427	0.022155289418379454
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Pleosporales.f__Didymellaceae	4.235545887371796	G	3.815720589819537	0.009979914602229027
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Nectriaceae.g__Fusarium	4.899100251523931	G	4.486989894723499	0.022155289418379454
+k__Fungi.p__Basidiomycota.c__Microbotryomycetes	4.290764252660349	G	3.86047188902449	0.010686209829985811
+k__Fungi.p__Basidiomycota.c__Microbotryomycetes.o__Sporidiobolales	4.290764252660349	G	3.86047188902449	0.010686209829985811
+k__Fungi.p__Basidiomycota.c__Microbotryomycetes.o__Sporidiobolales.f__Sporidiobolaceae	4.290764252660349	G	3.86047188902449	0.010686209829985811
+k__Fungi.p__Basidiomycota.c__Microbotryomycetes.o__Sporidiobolales.f__Sporidiobolaceae.g__Sporobolomyces	4.289300281151689	G	3.8652639469640255	0.009979914602229027
+k__Fungi.p__Basidiomycota.c__Tremellomycetes.o__Filobasidiales	4.327938610772758	G	3.9925411726618933	0.0009670992076878367
+k__Fungi.p__Basidiomycota.c__Tremellomycetes.o__Filobasidiales.f__Filobasidiaceae	4.327938610772758	G	3.9925411726618933	0.0009670992076878367
+k__Fungi.p__Basidiomycota.c__Tremellomycetes.o__Filobasidiales.f__Filobasidiaceae.g__Filobasidium	4.312520780955579	G	3.9766076658466387	0.0009670992076878367
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales	4.167395024112855			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Plectosphaerellaceae	4.1423376069655395			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Plectosphaerellaceae.g__Plectosphaerella	3.8147939019474464			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Agaricales	4.177099567033694	No	3.936364550611526	0.034351393244538
+k__Fungi.p__Basidiomycota.c__Tremellomycetes.o__Tremellales.f__Rhynchogastremataceae	4.2349870643588465	G	4.001909374772593	0.039214585144832136
+k__Fungi.p__Basidiomycota.c__Tremellomycetes.o__Tremellales.f__Rhynchogastremataceae.g__Papiliotrema	4.2349870643588465	G	4.001909374772593	0.039214585144832136
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Agaricales.f__Stephanosporaceae	4.174828470210193	No	3.958646496352807	0.0005346668976379378
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Agaricales.f__Stephanosporaceae.g__Lindtneria	4.174828470210193	No	3.958671065001837	0.0005346668976379378
+k__Fungi.p__Glomeromycota	4.293154393310591			-
+k__Fungi.p__Glomeromycota.c__Glomeromycetes	4.291283783112318			-
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales	4.290863519422574			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Nectriaceae.g__Gibberella	2.2344821550107956			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Plectosphaerellaceae.g__Gibellulopsis	3.863065534252841			-
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Dothideales	3.0870993112920484	G	2.819232473967386	0.02175756035184641
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Dothideales.f__Aureobasidiaceae	3.0870993112920484	G	2.8210040725092025	0.02175756035184641
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Dothideales.f__Aureobasidiaceae.g__Aureobasidium	3.0870993112920484	G	2.819890259156985	0.02175756035184641
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Sordariales.f__Chaetomiaceae	2.4414378166309842	No	2.3186188124941407	0.0032956196170546475
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales.f__Claroideoglomeraceae	4.254926573935211			-
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales.f__Claroideoglomeraceae.g__Claroideoglomus	4.254926573935211			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Auriculariales	4.0032937423977675	No	3.723125695115691	0.024167671549390233
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Auriculariales.f__unidentified	3.9914268890509765	No	3.715218658756451	0.048532532992999484
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Auriculariales.f__unidentified.g__unidentified	3.9914268890509765	No	3.724187511394862	0.048532532992999484
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales.f__Glomeraceae	3.505098661424563			-
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales.f__Glomeraceae.g__Rhizophagus	3.500772021514829			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Sordariales.f__Chaetomiaceae.g__Zopfiella	2.3447066686306526	No	2.195730554651005	0.014717506404465475
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Sordariales.f__Sordariaceae.g__Gelasinospora	1.636553829987373			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Polyporales.f__Ganodermataceae	0.0			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Glomerellaceae	2.916078544502166			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Glomerellaceae.g__Colletotrichum	2.916078544502166			-
+k__Fungi.p__Ascomycota.c__Dothideomycetes.o__Pleosporales.f__Phaeosphaeriaceae.g__Leptospora	2.62971329818309	No	2.33987774267661	0.01126328145599282
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Russulales	3.3976375523788653	No	3.0739260742930004	0.0007044107412462006
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Russulales.f__Peniophoraceae	3.3976375523788653	No	3.0739220708415873	0.0007044107412462006
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Russulales.f__Peniophoraceae.g__Peniophora	3.3976375523788653	No	3.073923682434804	0.0007044107412462006
+k__Fungi.p__Chytridiomycota.c__GS13	0.0			-
+k__Fungi.p__Chytridiomycota.c__GS13.o__unidentified	0.0			-
+k__Fungi.p__Chytridiomycota.c__GS13.o__unidentified.f__unidentified	0.0			-
+k__Fungi.p__Chytridiomycota.c__GS13.o__unidentified.f__unidentified.g__unidentified	0.0			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Gloeophyllales	0.0			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Gloeophyllales.f__Gloeophyllaceae	0.0			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Gloeophyllales.f__Gloeophyllaceae.g__Gloeophyllum	0.0			-
+k__Fungi.p__Glomeromycota.c__Glomeromycetes.o__Glomerales.f__Glomeraceae.g__unidentified	0.0			-
+k__Fungi.p__Glomeromycota.c__unidentified	2.616332810044499			-
+k__Fungi.p__Glomeromycota.c__unidentified.o__unidentified	2.616332810044499			-
+k__Fungi.p__Glomeromycota.c__unidentified.o__unidentified.f__unidentified	2.616332810044499			-
+k__Fungi.p__Glomeromycota.c__unidentified.o__unidentified.f__unidentified.g__unidentified	2.616332810044499			-
+k__Fungi.p__Ascomycota.c__Leotiomycetes.o__Helotiales.f__Helotiales_fam_Incertae_sedis	2.742959830128113	No	2.3728597417273147	0.014717506404465475
+k__Fungi.p__Ascomycota.c__Leotiomycetes.o__Helotiales.f__Helotiales_fam_Incertae_sedis.g__Acephala	2.742959830128113	No	2.367107771506777	0.014717506404465475
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Magnaporthales.f__Magnaporthaceae.g__Gaeumannomyces	0.0			-
+k__Fungi.p__Glomeromycota.c__Archaeosporomycetes	1.8437262589646592			-
+k__Fungi.p__Glomeromycota.c__Archaeosporomycetes.o__Archaeosporales	1.8437262589646592			-
+k__Fungi.p__Glomeromycota.c__Archaeosporomycetes.o__Archaeosporales.f__Archaeosporaceae	1.8437262589646592			-
+k__Fungi.p__Glomeromycota.c__Archaeosporomycetes.o__Archaeosporales.f__Archaeosporaceae.g__unidentified	1.8437262589646592			-
+k__Fungi.p__Mucoromycota.c__Mucoromycetes.o__Mucorales.f__Cunninghamellaceae.g__Gongronella	0.0			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Glomerellales.f__Plectosphaerellaceae.g__Lectera	1.736077527287459			-
+k__Fungi.p__Basidiomycota.c__Agaricomycetes.o__Agaricales.f__Cortinariaceae.g__Gymnopilus	0.0			-
+k__Fungi.p__Ascomycota.c__Sordariomycetes.o__Hypocreales.f__Bionectriaceae.g__Gliomastix	0.0			-

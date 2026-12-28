@@ -1,0 +1,131 @@
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Corynebacteriales.f__Nocardiaceae	3.038762449713209			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Corynebacteriales.f__Nocardiaceae.g__Nocardia	3.0263343082116485			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Corynebacteriales.f__Nocardiaceae.g__Rhodococcus	2.4108905346731864			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Glycomycetales	2.558570337132979			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Glycomycetales.f__Glycomycetaceae	2.558570337132979			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Glycomycetales.f__Glycomycetaceae.g__Glycomyces	2.558570337132979			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Kineosporiales	2.806303507310557	No	2.687039729078598	0.023651616655355992
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Kineosporiales.f__Kineosporiaceae	2.806303507310557	No	2.666295638317654	0.023651616655355992
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Propionibacteriales.f__Nocardioidaceae	3.8772884669593677			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Propionibacteriales.f__Nocardioidaceae.g__Kribbella	2.833571998270072			-
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Propionibacteriales.f__Nocardioidaceae.g__Marmoricola	2.7788787752850523	No	2.532307185628644	0.0477148802373512
+d__Bacteria.p__Actinobacteriota.c__Actinobacteria.o__Propionibacteriales.f__Nocardioidaceae.g__Nocardioides	3.796289013979576			-
+d__Bacteria.p__Actinobacteriota.c__Thermoleophilia.o__Gaiellales	4.04740571731949			-
+d__Bacteria.p__Actinobacteriota.c__Thermoleophilia.o__Gaiellales.f__Gaiellaceae	3.6887173081097453			-
+d__Bacteria.p__Actinobacteriota.c__Thermoleophilia.o__Gaiellales.f__Gaiellaceae.g__Gaiella	3.6887173081097453			-
+d__Bacteria.p__Actinobacteriota.c__Thermoleophilia.o__Gaiellales.f__uncultured	3.7350843306930965			-
+d__Bacteria.p__Actinobacteriota.c__Thermoleophilia.o__Gaiellales.f__uncultured.g__uncultured	3.7350843306930965			-
+d__Bacteria.p__Bdellovibrionota.c__Oligoflexia.o__0319_6G20	3.286105329545787			-
+d__Bacteria.p__Bdellovibrionota.c__Oligoflexia.o__0319_6G20.f__0319_6G20	3.286105329545787			-
+d__Bacteria.p__Bdellovibrionota.c__Oligoflexia.o__0319_6G20.f__0319_6G20.g__0319_6G20	3.286105329545787			-
+d__Bacteria.p__Chloroflexi.c__JG30_KF_CM66	2.1691163422131376			-
+d__Bacteria.p__Chloroflexi.c__JG30_KF_CM66.o__JG30_KF_CM66	2.1691163422131376			-
+d__Bacteria.p__Chloroflexi.c__JG30_KF_CM66.o__JG30_KF_CM66.f__JG30_KF_CM66	2.1691163422131376			-
+d__Bacteria.p__Chloroflexi.c__JG30_KF_CM66.o__JG30_KF_CM66.f__JG30_KF_CM66.g__JG30_KF_CM66	2.1691163422131376			-
+d__Bacteria.p__Chloroflexi.c__Ktedonobacteria.o__Ktedonobacterales.f__JG30_KF_AS9	3.1557389660227777			-
+d__Bacteria.p__Chloroflexi.c__Ktedonobacteria.o__Ktedonobacterales.f__JG30_KF_AS9.g__JG30_KF_AS9	3.1557389660227777			-
+d__Bacteria.p__Dependentiae.c__Babeliae.o__Babeliales.f__Babeliales	2.3956110840120823	No	2.284393861355099	0.033894853524689246
+d__Bacteria.p__Dependentiae.c__Babeliae.o__Babeliales.f__Babeliales.g__Babeliales	2.3956110840120823	No	2.2982842980236513	0.033894853524689246
+d__Bacteria.p__Desulfobacterota.c__Desulfuromonadia.o__Geobacterales	2.385487472585526			-
+d__Bacteria.p__Desulfobacterota.c__Desulfuromonadia.o__Geobacterales.f__Geobacteraceae	2.385487472585526			-
+d__Bacteria.p__Desulfobacterota.c__Desulfuromonadia.o__Geobacterales.f__Geobacteraceae.g__uncultured	2.335447763979663			-
+d__Bacteria.p__Desulfobacterota.c__Syntrophobacteria	2.3738394981370967	No	2.5362755368927985	0.010909498364269273
+d__Bacteria.p__Desulfobacterota.c__Syntrophobacteria.o__Syntrophobacterales	2.3738394981370967	No	2.67330900445221	0.010909498364269273
+d__Bacteria.p__Desulfobacterota.c__Syntrophobacteria.o__Syntrophobacterales.f__Syntrophobacteraceae	2.3738394981370967	No	2.5724469010352267	0.010909498364269273
+d__Bacteria.p__Desulfobacterota.c__Syntrophobacteria.o__Syntrophobacterales.f__Syntrophobacteraceae.g__Syntrophobacter	2.3738394981370967	No	2.5323090646172894	0.0057611628160176035
+d__Bacteria.p__Desulfobacterota.c__uncultured	2.7388885161942844	No	2.5670460375439275	0.023651616655355992
+d__Bacteria.p__Desulfobacterota.c__uncultured.o__uncultured	2.7388885161942844	No	2.5919728509594644	0.023651616655355992
+d__Bacteria.p__Desulfobacterota.c__uncultured.o__uncultured.f__uncultured	2.7388885161942844	No	2.581380815277872	0.023651616655355992
+d__Bacteria.p__Desulfobacterota.c__uncultured.o__uncultured.f__uncultured.g__uncultured	2.7388885161942844	No	2.5853305041012904	0.023651616655355992
+d__Bacteria.p__Gemmatimonadota	2.698782407619754			-
+d__Bacteria.p__Gemmatimonadota.c__Gemmatimonadetes	2.698782407619754			-
+d__Bacteria.p__Gemmatimonadota.c__Gemmatimonadetes.o__Gemmatimonadales	2.698782407619754			-
+d__Bacteria.p__Gemmatimonadota.c__Gemmatimonadetes.o__Gemmatimonadales.f__Gemmatimonadaceae	2.698782407619754			-
+d__Bacteria.p__Gemmatimonadota.c__Gemmatimonadetes.o__Gemmatimonadales.f__Gemmatimonadaceae.g__Gemmatimonas	2.436875452848059			-
+d__Bacteria.p__Gemmatimonadota.c__Gemmatimonadetes.o__Gemmatimonadales.f__Gemmatimonadaceae.g__uncultured	2.3547529191750494			-
+d__Bacteria.p__Nitrospirota	2.61280809542665	No	2.442765482766662	0.010909498364269273
+d__Bacteria.p__Nitrospirota.c__4_29_1	2.1326242647734244	No	2.2636399465094073	0.033894853524689246
+d__Bacteria.p__Nitrospirota.c__4_29_1.o__4_29_1	2.1326242647734244	No	2.2777289655086688	0.033894853524689246
+d__Bacteria.p__Nitrospirota.c__4_29_1.o__4_29_1.f__4_29_1	2.1326242647734244	No	2.2629266989610666	0.033894853524689246
+d__Bacteria.p__Nitrospirota.c__4_29_1.o__4_29_1.f__4_29_1.g__4_29_1	2.1326242647734244	No	2.274792649670252	0.033894853524689246
+d__Bacteria.p__Proteobacteria.c__Alphaproteobacteria.o__Rhizobiales.f__Rhizobiales_Incertae_Sedis.g__Nordella	1.8365350287282671			-
+d__Bacteria.p__Proteobacteria.c__Alphaproteobacteria.o__Sphingomonadales.f__Sphingomonadaceae.g__Novosphingobium	4.279448546628259			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria	5.657246474970946	G	5.120053976693992	0.02013675155034643
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales	5.599003481279571	G	5.08778121967464	0.02013675155034643
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__A21b	1.4891850757943468			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__A21b.g__A21b	1.4891850757943468			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Alcaligenaceae	3.0175182787453205			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae	5.4283241724410125			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae.g__Burkholderia_Caballeronia_Paraburkholderia	5.224169991322439			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae.g__Cupriavidus	3.26346485686663			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae.g__Pandoraea	2.631169002816818			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae.g__Ralstonia	4.906659966273731			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Burkholderiaceae.g__uncultured	2.8111688437861773			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae	4.746534816474742			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Acidovorax	3.6211844348533675			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Aquabacterium	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Comamonas	3.7895686997766553			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Delftia	2.644723753202667			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Diaphorobacter	2.1126550629389307			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Pseudorhodoferax	3.187767150877185			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Ramlibacter	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Rhizobacter	2.266138063684323			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Roseateles	3.640215480429877			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__uncultured	2.8574968474595335			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Comamonadaceae.g__Variovorax	2.2292952317842207			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Methylophilaceae	3.0681084546277977			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Methylophilaceae.g__Methylophilus	2.6511228520332675			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Nitrosomonadaceae	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Nitrosomonadaceae.g__Ellin6067	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Nitrosomonadaceae.g__mle1_7	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Oxalobacteraceae	4.805585127210937			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Oxalobacteraceae.g__Duganella	3.60326949228094			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Oxalobacteraceae.g__Herbaspirillum	4.464940146780814			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Oxalobacteraceae.g__Massilia	3.3533459405799686			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Oxalobacteraceae.g__Noviherbaspirillum	2.907120446037473			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Rhodocyclaceae	3.838989386008803			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Rhodocyclaceae.g__Sulfuritalea	2.0987527954815004			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Rhodocyclaceae.g__uncultured	3.3920648161795803			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__SC_I_84	3.038348061944114			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__SC_I_84.g__SC_I_84	3.038348061944114			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__Sutterellaceae	1.8662089690056263			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__TRA3_20	1.1381526753377353			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Burkholderiales.f__TRA3_20.g__TRA3_20	1.1381526753377353			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Cellvibrionales	1.3167750455948555			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Cellvibrionales.f__Cellvibrionaceae	1.3167750455948555			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Cellvibrionales.f__Cellvibrionaceae.g__Cellvibrio	1.3167750455948555			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Diplorickettsiales	2.6214331899228687			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Diplorickettsiales.f__Diplorickettsiaceae	2.6214331899228687			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Diplorickettsiales.f__Diplorickettsiaceae.g__uncultured	2.6214331899228687			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales	3.910368444857893			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Enterobacteriaceae	3.567384363191746			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Enterobacteriaceae.g__Enterobacter	3.0114831213096607			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Enterobacteriaceae.g__Enterobacteriaceae	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Enterobacteriaceae.g__Escherichia_Shigella	2.923398162289511			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Enterobacteriaceae.g__Klebsiella	3.2500869516704167			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Erwiniaceae	3.022255960999129			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Erwiniaceae.g__Erwinia	2.987429368645977			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Erwiniaceae.g__Pantoea	0.0			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Yersiniaceae	3.382182264367757			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Enterobacterales.f__Yersiniaceae.g__Serratia	3.382182264367757			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Gammaproteobacteria_Incertae_Sedis	3.9380392453335653			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Gammaproteobacteria_Incertae_Sedis.f__Unknown_Family	3.9380392453335653			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Gammaproteobacteria_Incertae_Sedis.f__Unknown_Family.g__Acidibacter	2.296826094087825			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Gammaproteobacteria_Incertae_Sedis.f__Unknown_Family.g__Candidatus_Berkiella	2.2321576090938247			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Gammaproteobacteria_Incertae_Sedis.f__Unknown_Family.g__Candidatus_Ovatusbacter	3.921033913987115			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Pseudomonadales	4.100214118255165			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Pseudomonadales.f__Pseudomonadaceae	4.100214118255165			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Pseudomonadales.f__Pseudomonadaceae.g__Pseudomonas	4.100214118255165			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__uncultured	2.70828893955329			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__uncultured.f__uncultured	2.70828893955329			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__uncultured.f__uncultured.g__uncultured	2.70828893955329			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales	4.463040069926968			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Rhodanobacteraceae	4.397171050145221			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Rhodanobacteraceae.g__Dokdonella	1.9861674118883639			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Rhodanobacteraceae.g__Dyella	4.385407229465728			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Rhodanobacteraceae.g__Rhodanobacter	2.537093127507732			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Xanthomonadaceae	3.6114186316598103			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Xanthomonadaceae.g__Lysobacter	2.7296407948136094			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Xanthomonadaceae.g__Pseudoxanthomonas	2.3633440676370365			-
+d__Bacteria.p__Proteobacteria.c__Gammaproteobacteria.o__Xanthomonadales.f__Xanthomonadaceae.g__Stenotrophomonas	3.521097052915384			-
+d__Bacteria.p__Verrucomicrobiota.c__Verrucomicrobiae.o__Pedosphaerales.f__Pedosphaeraceae.g__Pedosphaeraceae	2.073290514833301	No	2.3660535489523	0.033894853524689246
