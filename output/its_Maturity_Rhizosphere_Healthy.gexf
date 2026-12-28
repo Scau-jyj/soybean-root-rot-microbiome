@@ -1,0 +1,1318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.3" xmlns:viz="http://www.gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.3 http://www.gexf.net/1.3/gexf.xsd" version="1.3">
+  <meta lastmodifieddate="2026-12-25">
+    <creator>trans_network class</creator>
+    <description>igraph -&gt; gexf converted file</description>
+    <keywords>igraph, gexf, R, rgexf</keywords>
+  </meta>
+  <graph mode="static" defaultedgetype="undirected">
+    <attributes class="node" mode="static">
+      <attribute id="att1" title="taxa" type="string"/>
+      <attribute id="att2" title="Phylum" type="string"/>
+      <attribute id="att3" title="RelativeAbundance" type="float"/>
+      <attribute id="att4" title="module" type="string"/>
+      <attribute id="att5" title="Genus" type="string"/>
+      <attribute id="att6" title="Degree" type="string"/>
+      <attribute id="att7" title="Betweenness" type="string"/>
+    </attributes>
+    <attributes class="edge" mode="static">
+      <attribute id="att1" title="label" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="1" label="ASV_1">
+        <attvalues>
+          <attvalue for="att1" value="ASV_1"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="27.8505772557223"/>
+          <attvalue for="att4" value="M9"/>
+          <attvalue for="att5" value="Passalora"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="213.5817207966" y="236.04244595769" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="2" label="ASV_2">
+        <attvalues>
+          <attvalue for="att1" value="ASV_2"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="10.149995977312"/>
+          <attvalue for="att4" value="M9"/>
+          <attvalue for="att5" value="Cladosporium"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0.000528820729772607"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="16.0084939541825" y="-211.149105355491" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="3" label="ASV_8">
+        <attvalues>
+          <attvalue for="att1" value="ASV_8"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="2.07017579146386"/>
+          <attvalue for="att4" value="M9"/>
+          <attvalue for="att5" value="Sporobolomyces"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-111.849610993754" y="-218.553197995937" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="4" label="ASV_11">
+        <attvalues>
+          <attvalue for="att1" value="ASV_11"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="7.21946779838288"/>
+          <attvalue for="att4" value="M20"/>
+          <attvalue for="att5" value="Erysiphe"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-175.278712070879" y="239.931265195112" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="5" label="ASV_21">
+        <attvalues>
+          <attvalue for="att1" value="ASV_21"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0351985196508307"/>
+          <attvalue for="att4" value="M17"/>
+          <attvalue for="att5" value="Athelia"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="117.320249313293" y="245.715668193646" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="6" label="ASV_29">
+        <attvalues>
+          <attvalue for="att1" value="ASV_29"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.594603564101533"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Fusarium"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-144.091143258914" y="-68.6993435130347" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="7" label="ASV_50">
+        <attvalues>
+          <attvalue for="att1" value="ASV_50"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.206162757954865"/>
+          <attvalue for="att4" value="M15"/>
+          <attvalue for="att5" value="Sporobolomyces"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-28.8685723840649" y="-75.3223042190263" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="8" label="ASV_74">
+        <attvalues>
+          <attvalue for="att1" value="ASV_74"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.400508870026952"/>
+          <attvalue for="att4" value="M20"/>
+          <attvalue for="att5" value="Metarhizium"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-208.262307754871" y="-52.3155543001778" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="9" label="ASV_76">
+        <attvalues>
+          <attvalue for="att1" value="ASV_76"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0661229333440605"/>
+          <attvalue for="att4" value="M4"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="11.1650204623867" y="120.354817121949" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="10" label="ASV_82">
+        <attvalues>
+          <attvalue for="att1" value="ASV_82"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.688885313166258"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Edenia"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-114.216745748922" y="237.070081226478" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="11" label="ASV_83">
+        <attvalues>
+          <attvalue for="att1" value="ASV_83"/>
+          <attvalue for="att2" value="Mucoromycota"/>
+          <attvalue for="att3" value="0.416348203869826"/>
+          <attvalue for="att4" value="M17"/>
+          <attvalue for="att5" value="Mucor"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-143.040175124292" y="-47.5017735886946" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="12" label="ASV_91">
+        <attvalues>
+          <attvalue for="att1" value="ASV_91"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0367070276358663"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="214.992051371272" y="120.478800783818" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="13" label="ASV_112">
+        <attvalues>
+          <attvalue for="att1" value="ASV_112"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00578261394263647"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Cyphellophora"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-222.977365416608" y="-250" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="14" label="ASV_113">
+        <attvalues>
+          <attvalue for="att1" value="ASV_113"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0130737358703085"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Serendipita"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-218.073744763707" y="233.617915931704" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="15" label="ASV_125">
+        <attvalues>
+          <attvalue for="att1" value="ASV_125"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0663743513415664"/>
+          <attvalue for="att4" value="M10"/>
+          <attvalue for="att5" value="Sporobolomyces"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="179.316321798836" y="60.0262855383252" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="16" label="ASV_132">
+        <attvalues>
+          <attvalue for="att1" value="ASV_132"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.128474596725532"/>
+          <attvalue for="att4" value="M15"/>
+          <attvalue for="att5" value="Hannaella"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-59.6401030283342" y="20.558982537039" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="17" label="ASV_138">
+        <attvalues>
+          <attvalue for="att1" value="ASV_138"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.041483969588479"/>
+          <attvalue for="att4" value="M19"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="190.926568480924" y="228.237833390463" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="18" label="ASV_146">
+        <attvalues>
+          <attvalue for="att1" value="ASV_146"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.135011464660686"/>
+          <attvalue for="att4" value="M18"/>
+          <attvalue for="att5" value="Massariosphaeria"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="11.8527589114245" y="-106.864028702175" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="19" label="ASV_148">
+        <attvalues>
+          <attvalue for="att1" value="ASV_148"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00477694195261274"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Cladosporium"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="85.202410341207" y="-111.052468151068" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="20" label="ASV_150">
+        <attvalues>
+          <attvalue for="att1" value="ASV_150"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0610945733939418"/>
+          <attvalue for="att4" value="M21"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="200.29117345144" y="-230.515104075649" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="21" label="ASV_175">
+        <attvalues>
+          <attvalue for="att1" value="ASV_175"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0241361277605696"/>
+          <attvalue for="att4" value="M12"/>
+          <attvalue for="att5" value="Corynespora"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-92.6888808358634" y="162.651927165272" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="22" label="ASV_179">
+        <attvalues>
+          <attvalue for="att1" value="ASV_179"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0462609115410918"/>
+          <attvalue for="att4" value="M21"/>
+          <attvalue for="att5" value="Curvularia"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-6.69534407833021" y="-103.454451478386" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="23" label="ASV_200">
+        <attvalues>
+          <attvalue for="att1" value="ASV_200"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00351985196508307"/>
+          <attvalue for="att4" value="M3"/>
+          <attvalue for="att5" value="Trichoderma"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="38.8091800266096" y="-8.7082406895602" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="24" label="ASV_201">
+        <attvalues>
+          <attvalue for="att1" value="ASV_201"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0158393338428738"/>
+          <attvalue for="att4" value="M11"/>
+          <attvalue for="att5" value="Curvularia"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-230.486084303713" y="107.517578575267" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="25" label="ASV_205">
+        <attvalues>
+          <attvalue for="att1" value="ASV_205"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0269017257331349"/>
+          <attvalue for="att4" value="M11"/>
+          <attvalue for="att5" value="Aspergillus"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-23.1998423561756" y="-104.22254935044" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="26" label="ASV_206">
+        <attvalues>
+          <attvalue for="att1" value="ASV_206"/>
+          <attvalue for="att2" value="Unclassified"/>
+          <attvalue for="att3" value="0.00578261394263647"/>
+          <attvalue for="att4" value="M7"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-51.7670544496967" y="-35.4092087330994" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="27" label="ASV_209">
+        <attvalues>
+          <attvalue for="att1" value="ASV_209"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0175992598254153"/>
+          <attvalue for="att4" value="M4"/>
+          <attvalue for="att5" value="Aureobasidium"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="178.9236968895" y="-201.804436575371" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="28" label="ASV_216">
+        <attvalues>
+          <attvalue for="att1" value="ASV_216"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.103081378977433"/>
+          <attvalue for="att4" value="M18"/>
+          <attvalue for="att5" value="Hannaella"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-92.1197394212397" y="-36.1064114286084" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="29" label="ASV_221">
+        <attvalues>
+          <attvalue for="att1" value="ASV_221"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0590832294138944"/>
+          <attvalue for="att4" value="M12"/>
+          <attvalue for="att5" value="Udeniomyces"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="113.328259659245" y="177.202791947669" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="30" label="ASV_222">
+        <attvalues>
+          <attvalue for="att1" value="ASV_222"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0477694195261274"/>
+          <attvalue for="att4" value="M13"/>
+          <attvalue for="att5" value="Aureobasidium"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="246.731136318965" y="208.344197466667" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="31" label="ASV_226">
+        <attvalues>
+          <attvalue for="att1" value="ASV_226"/>
+          <attvalue for="att2" value="Chytridiomycota"/>
+          <attvalue for="att3" value="0.0849792831570055"/>
+          <attvalue for="att4" value="M14"/>
+          <attvalue for="att5" value="Boothiomyces"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-186.649536637533" y="180.546634060994" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="32" label="ASV_228">
+        <attvalues>
+          <attvalue for="att1" value="ASV_228"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0090510479102136"/>
+          <attvalue for="att4" value="M4"/>
+          <attvalue for="att5" value="Curvularia"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="179.014814920027" y="-28.2029462776225" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="33" label="ASV_235">
+        <attvalues>
+          <attvalue for="att1" value="ASV_235"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0445009855585502"/>
+          <attvalue for="att4" value="M6"/>
+          <attvalue for="att5" value="Aureobasidium"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="186.693136905704" y="68.9949999702762" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="34" label="ASV_243">
+        <attvalues>
+          <attvalue for="att1" value="ASV_243"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00175992598254153"/>
+          <attvalue for="att4" value="M6"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="108.902632336282" y="44.5318196472734" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="35" label="ASV_244">
+        <attvalues>
+          <attvalue for="att1" value="ASV_244"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0140794078603323"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Ascochyta"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-14.5593474244694" y="-174.175404171371" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="36" label="ASV_263">
+        <attvalues>
+          <attvalue for="att1" value="ASV_263"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00879962991270767"/>
+          <attvalue for="att4" value="M5"/>
+          <attvalue for="att5" value="Purpureocillium"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="159.237587378687" y="89.1907604270817" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="37" label="ASV_265">
+        <attvalues>
+          <attvalue for="att1" value="ASV_265"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00578261394263647"/>
+          <attvalue for="att4" value="M5"/>
+          <attvalue for="att5" value="Pochonia"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="166.71076989652" y="90.6588988907835" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="38" label="ASV_270">
+        <attvalues>
+          <attvalue for="att1" value="ASV_270"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.00201134398004747"/>
+          <attvalue for="att4" value="M6"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="76.7017102475291" y="6.83408410168357" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="39" label="ASV_275">
+        <attvalues>
+          <attvalue for="att1" value="ASV_275"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.003771269962589"/>
+          <attvalue for="att4" value="M8"/>
+          <attvalue for="att5" value="Aureobasidium"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-127.206911048569" y="16.2654438380296" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="40" label="ASV_278">
+        <attvalues>
+          <attvalue for="att1" value="ASV_278"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.003771269962589"/>
+          <attvalue for="att4" value="M8"/>
+          <attvalue for="att5" value="unidentified"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-203.517555876836" y="87.5738828599476" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="41" label="ASV_286">
+        <attvalues>
+          <attvalue for="att1" value="ASV_286"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00201134398004747"/>
+          <attvalue for="att4" value="M4"/>
+          <attvalue for="att5" value="Emericellopsis"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="24.7172410476259" y="139.030781553769" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="42" label="ASV_304">
+        <attvalues>
+          <attvalue for="att1" value="ASV_304"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0133251538678145"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Plectosphaerella"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="221.384189382338" y="-180.771298482375" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="43" label="ASV_315">
+        <attvalues>
+          <attvalue for="att1" value="ASV_315"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0392212076109256"/>
+          <attvalue for="att4" value="M16"/>
+          <attvalue for="att5" value="Exserohilum"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="103.548182204438" y="80.4132823858478" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="44" label="ASV_319">
+        <attvalues>
+          <attvalue for="att1" value="ASV_319"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00729112192767207"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Metacordyceps"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="24.0285496560699" y="11.6098944428355" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="45" label="ASV_322">
+        <attvalues>
+          <attvalue for="att1" value="ASV_322"/>
+          <attvalue for="att2" value="Unclassified"/>
+          <attvalue for="att3" value="0.003771269962589"/>
+          <attvalue for="att4" value="M5"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-215.048479419393" y="-41.5470065055062" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="46" label="ASV_323">
+        <attvalues>
+          <attvalue for="att1" value="ASV_323"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0306729956957239"/>
+          <attvalue for="att4" value="M14"/>
+          <attvalue for="att5" value="Vishniacozyma"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="17.1229007147926" y="1.26738929650966" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="47" label="ASV_324">
+        <attvalues>
+          <attvalue for="att1" value="ASV_324"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0123194818777907"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Hannaella"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-58.4868134332711" y="-182.622673736027" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="48" label="ASV_333">
+        <attvalues>
+          <attvalue for="att1" value="ASV_333"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00251417997505933"/>
+          <attvalue for="att4" value="M10"/>
+          <attvalue for="att5" value="Ascochyta"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="2.209939628661" y="-82.4036886120851" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="49" label="ASV_346">
+        <attvalues>
+          <attvalue for="att1" value="ASV_346"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0165935878353916"/>
+          <attvalue for="att4" value="M1"/>
+          <attvalue for="att5" value="Torula"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="184.370930266059" y="-214.083618835803" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="50" label="ASV_347">
+        <attvalues>
+          <attvalue for="att1" value="ASV_347"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0110623918902611"/>
+          <attvalue for="att4" value="M5"/>
+          <attvalue for="att5" value="Acremonium"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-126.819887854189" y="119.820097387613" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="51" label="ASV_369">
+        <attvalues>
+          <attvalue for="att1" value="ASV_369"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0354499376483366"/>
+          <attvalue for="att4" value="M7"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-184.468192055511" y="250" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="52" label="ASV_390">
+        <attvalues>
+          <attvalue for="att1" value="ASV_390"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.00729112192767207"/>
+          <attvalue for="att4" value="M13"/>
+          <attvalue for="att5" value="Gloeophyllum"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-49.8219073976371" y="149.349600332996" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="53" label="ASV_415">
+        <attvalues>
+          <attvalue for="att1" value="ASV_415"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0163421698378857"/>
+          <attvalue for="att4" value="M3"/>
+          <attvalue for="att5" value="Lecanicillium"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="188.613125776361" y="-47.9670125962629" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="54" label="ASV_436">
+        <attvalues>
+          <attvalue for="att1" value="ASV_436"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00175992598254153"/>
+          <attvalue for="att4" value="M3"/>
+          <attvalue for="att5" value="Chaetomella"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="14.4897182358474" y="133.242660746551" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="55" label="ASV_437">
+        <attvalues>
+          <attvalue for="att1" value="ASV_437"/>
+          <attvalue for="att2" value="unidentified"/>
+          <attvalue for="att3" value="0.0108109738927551"/>
+          <attvalue for="att4" value="M3"/>
+          <attvalue for="att5" value="unidentified"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="250" y="-109.862170456803" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="56" label="ASV_465">
+        <attvalues>
+          <attvalue for="att1" value="ASV_465"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0060340319401424"/>
+          <attvalue for="att4" value="M3"/>
+          <attvalue for="att5" value="Papiliotrema"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-87.7820374981489" y="150.840516742599" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="57" label="ASV_489">
+        <attvalues>
+          <attvalue for="att1" value="ASV_489"/>
+          <attvalue for="att2" value="Unclassified"/>
+          <attvalue for="att3" value="0.0090510479102136"/>
+          <attvalue for="att4" value="M16"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="191.044426396871" y="149.207277312093" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="58" label="ASV_502">
+        <attvalues>
+          <attvalue for="att1" value="ASV_502"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.00804537592018987"/>
+          <attvalue for="att4" value="M2"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="5"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-231.420568460703" y="-100.041137868553" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="59" label="ASV_509">
+        <attvalues>
+          <attvalue for="att1" value="ASV_509"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0181020958204272"/>
+          <attvalue for="att4" value="M6"/>
+          <attvalue for="att5" value="Hannaella"/>
+          <attvalue for="att6" value="3"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-54.6941250189518" y="-210.420507506543" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="60" label="ASV_518">
+        <attvalues>
+          <attvalue for="att1" value="ASV_518"/>
+          <attvalue for="att2" value="Basidiomycota"/>
+          <attvalue for="att3" value="0.0030170159700712"/>
+          <attvalue for="att4" value="M4"/>
+          <attvalue for="att5" value="Naganishia"/>
+          <attvalue for="att6" value="4"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-250" y="223.686694831533" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="61" label="ASV_552">
+        <attvalues>
+          <attvalue for="att1" value="ASV_552"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.0271531437306408"/>
+          <attvalue for="att4" value="M19"/>
+          <attvalue for="att5" value="Fusicladium"/>
+          <attvalue for="att6" value="1"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-66.5560289474315" y="229.514716886088" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="62" label="ASV_586">
+        <attvalues>
+          <attvalue for="att1" value="ASV_586"/>
+          <attvalue for="att2" value="Unclassified"/>
+          <attvalue for="att3" value="0.0145822438553441"/>
+          <attvalue for="att4" value="M7"/>
+          <attvalue for="att5" value="Unclassified"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="67.4236361877028" y="173.260327371492" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+      <node id="63" label="ASV_628">
+        <attvalues>
+          <attvalue for="att1" value="ASV_628"/>
+          <attvalue for="att2" value="Ascomycota"/>
+          <attvalue for="att3" value="0.00779395792268394"/>
+          <attvalue for="att4" value="M8"/>
+          <attvalue for="att5" value="Clohesyomyces"/>
+          <attvalue for="att6" value="2"/>
+          <attvalue for="att7" value="0"/>
+        </attvalues>
+        <viz:color r="255" g="99" b="71" a="1"/>
+        <viz:position x="-129.64063429557" y="-155.083595010047" z="0"/>
+        <viz:size value="7.93650793650794"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" label="+" source="1" target="2" weight="0.9393939">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="1" label="+" source="2" target="3" weight="0.9393939">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="2" label="+" source="4" target="8" weight="0.9393939">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="3" label="+" source="5" target="11" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="4" label="+" source="6" target="10" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="5" label="+" source="6" target="14" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="6" label="+" source="6" target="35" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="7" label="+" source="6" target="42" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="8" label="+" source="6" target="49" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="9" label="+" source="7" target="16" weight="0.9846154">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="10" label="+" source="9" target="27" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="11" label="+" source="9" target="32" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="12" label="+" source="9" target="41" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="13" label="+" source="9" target="60" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="14" label="+" source="10" target="14" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="15" label="+" source="10" target="35" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="16" label="+" source="10" target="42" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="17" label="+" source="10" target="49" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="18" label="+" source="12" target="13" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="19" label="+" source="12" target="19" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="20" label="+" source="12" target="44" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="21" label="+" source="12" target="47" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="22" label="+" source="12" target="58" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="23" label="+" source="13" target="19" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="24" label="+" source="13" target="44" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="25" label="+" source="13" target="47" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="26" label="+" source="13" target="58" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="27" label="+" source="14" target="35" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="28" label="+" source="14" target="42" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="29" label="+" source="14" target="49" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="30" label="+" source="15" target="48" weight="0.9753086">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="31" label="+" source="17" target="61" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="32" label="+" source="18" target="28" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="33" label="+" source="19" target="44" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="34" label="+" source="19" target="47" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="35" label="+" source="19" target="58" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="36" label="+" source="20" target="22" weight="0.9483871">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="37" label="+" source="21" target="29" weight="0.9753086">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="38" label="+" source="23" target="53" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="39" label="+" source="23" target="54" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="40" label="+" source="23" target="55" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="41" label="+" source="23" target="56" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="42" label="+" source="24" target="25" weight="0.9753086">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="43" label="+" source="26" target="51" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="44" label="+" source="26" target="62" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="45" label="+" source="27" target="32" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="46" label="+" source="27" target="41" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="47" label="+" source="27" target="60" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="48" label="+" source="30" target="52" weight="0.9816514">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="49" label="+" source="31" target="46" weight="0.9816514">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="50" label="+" source="32" target="41" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="51" label="+" source="32" target="60" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="52" label="+" source="33" target="34" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="53" label="+" source="33" target="38" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="54" label="+" source="33" target="59" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="55" label="+" source="34" target="38" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="56" label="+" source="34" target="59" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="57" label="+" source="35" target="42" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="58" label="+" source="35" target="49" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="59" label="+" source="36" target="37" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="60" label="+" source="36" target="45" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="61" label="+" source="36" target="50" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="62" label="+" source="37" target="45" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="63" label="+" source="37" target="50" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="64" label="+" source="38" target="59" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="65" label="+" source="39" target="40" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="66" label="+" source="39" target="63" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="67" label="+" source="40" target="63" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="68" label="+" source="41" target="60" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="69" label="+" source="42" target="49" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="70" label="+" source="43" target="57" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="71" label="+" source="44" target="47" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="72" label="+" source="44" target="58" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="73" label="+" source="45" target="50" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="74" label="+" source="47" target="58" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="75" label="+" source="51" target="62" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="76" label="+" source="53" target="54" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="77" label="+" source="53" target="55" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="78" label="+" source="53" target="56" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="79" label="+" source="54" target="55" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="80" label="+" source="54" target="56" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+      <edge id="81" label="+" source="55" target="56" weight="1">
+        <attvalues>
+          <attvalue for="att1" value="+"/>
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
