@@ -1,0 +1,101 @@
+"ASV","n_strain","strains","best_strain","best_pident","best_ASV_coverage","Phylum","Family","Genus","Niche","In_method1_99","In_method2_114","In_method3_103"
+"ASV_1",1,"BL06","BL06",100,1,"Proteobacteria","Xanthobacteraceae","Bradyrhizobium","Root and rhizosphere",TRUE,TRUE,FALSE
+"ASV_153",1,"BS64","BS64",100,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_28",1,"BAK40","BAK40",100,1,"Proteobacteria","Oxalobacteraceae","Herbaspirillum","Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_290",1,"BK54","BK54",100,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_446",1,"BL47","BL47",100,1,"Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizosphere",FALSE,FALSE,FALSE
+"ASV_118",1,"BL06","BL06",99.737,1,"Proteobacteria","Xanthobacteraceae","Bradyrhizobium","Root",TRUE,FALSE,FALSE
+"ASV_233",1,"BL06","BL06",99.737,1,"Proteobacteria","Xanthobacteraceae","Bradyrhizobium","Root",TRUE,FALSE,FALSE
+"ASV_250",1,"BL06","BL06",99.737,1,"Proteobacteria","Xanthobacteraceae","Bradyrhizobium","Root",TRUE,FALSE,FALSE
+"ASV_114",1,"BAK40","BAK40",99.731,1,"Proteobacteria","Oxalobacteraceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_72",1,"BAK40","BAK40",99.731,1,"Proteobacteria","Oxalobacteraceae","Herbaspirillum","Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_139",1,"BS64","BS64",99.481,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_226",1,"BU71","BU71",99.469,1,"Proteobacteria","Enterobacteriaceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_420",1,"BU71","BU71",99.469,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_698",1,"BS64","BS64",99.221,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_89",1,"BU71","BU71",99.204,1,"Proteobacteria","Erwiniaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_207",1,"BAK40","BAK40",99.194,1,"Proteobacteria","Oxalobacteraceae","Duganella","Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_334",1,"BAK40","BAK40",99.194,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",FALSE,FALSE,FALSE
+"ASV_155",1,"BS64","BS64",98.961,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_90",1,"BS64","BS64",98.961,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_279",1,"BU71","BU71",98.939,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_52",1,"BU71","BU71",98.939,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_15",1,"BU71","BU71",98.674,1,"Proteobacteria","Erwiniaceae",NA,"Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_20",1,"BU71","BU71",98.674,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_3",1,"BU71","BU71",98.674,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_80",1,"BU71","BU71",98.674,1,"Proteobacteria","Enterobacteriaceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_70",1,"BAK40","BAK40",98.656,1,"Proteobacteria","Oxalobacteraceae",NA,"Root and rhizosphere",TRUE,FALSE,TRUE
+"ASV_956",1,"BAK40","BAK40",98.656,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root",TRUE,FALSE,FALSE
+"ASV_1017",1,"BU71","BU71",98.408,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_189",1,"BU71","BU71",98.408,1,"Proteobacteria","Enterobacteriaceae",NA,"Rhizosphere",FALSE,TRUE,FALSE
+"ASV_23",1,"BU71","BU71",98.408,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_292",1,"BU71","BU71",98.408,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_30",1,"BU71","BU71",98.408,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_49",1,"BU71","BU71",98.408,1,"Proteobacteria","Erwiniaceae",NA,"Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_98",1,"BU71","BU71",98.408,1,"Proteobacteria","Erwiniaceae",NA,"Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_277",1,"BAK40","BAK40",98.387,1,"Proteobacteria","Oxalobacteraceae","Herbaspirillum","Root",FALSE,FALSE,FALSE
+"ASV_500",1,"BAK40","BAK40",98.387,1,"Proteobacteria","Oxalobacteraceae",NA,"Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_712",1,"BAK40","BAK40",98.387,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",FALSE,FALSE,FALSE
+"ASV_1536",1,"BS64","BS64",98.182,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_896",1,"BS64","BS64",98.182,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_103",1,"BK54","BK54",98.158,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_132",1,"BU71","BU71",98.143,1,"Proteobacteria",NA,NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_547",1,"BU71","BU71",98.143,1,"Proteobacteria","Enterobacteriaceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_65",1,"BU71","BU71",98.143,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_106",1,"BAL75","BAL75",98.138,1,"Proteobacteria","Sphingomonadaceae","Novosphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_379",1,"BAK40","BAK40",98.118,1,"Proteobacteria","Oxalobacteraceae","Duganella","Root",FALSE,TRUE,FALSE
+"ASV_897",1,"BAK40","BAK40",98.118,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root",TRUE,FALSE,FALSE
+"ASV_319",1,"BS64","BS64",97.922,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_360",1,"BS64","BS64",97.922,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_38",1,"BS64","BS64",97.922,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_201",1,"BU71","BU71",97.884,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_25",1,"BU71","BU71",97.878,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_48",1,"BU71","BU71",97.878,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_264",1,"BAL75","BAL75",97.872,1,"Proteobacteria","Sphingomonadaceae","Novosphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_1081",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",FALSE,FALSE,FALSE
+"ASV_112",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae",NA,"Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_1602",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",TRUE,FALSE,FALSE
+"ASV_599",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",FALSE,TRUE,FALSE
+"ASV_602",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",TRUE,FALSE,FALSE
+"ASV_684",1,"BAK40","BAK40",97.849,1,"Proteobacteria","Oxalobacteraceae","Duganella","Root",TRUE,FALSE,TRUE
+"ASV_287",1,"BS64","BS64",97.662,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_344",1,"BS64","BS64",97.662,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_543",1,"BS64","BS64",97.662,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_668",1,"BS64","BS64",97.662,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_1963",1,"BL06","BL06",97.632,1,"Proteobacteria","Xanthobacteraceae",NA,"Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_2225",1,"BK54","BK54",97.632,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Rhizosphere",FALSE,FALSE,FALSE
+"ASV_237",1,"BK54","BK54",97.632,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Root",FALSE,FALSE,FALSE
+"ASV_262",1,"BK54","BK54",97.632,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_733",1,"BU71","BU71",97.619,1,"Proteobacteria",NA,NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_11",1,"BU71","BU71",97.613,1,"Proteobacteria","Enterobacteriaceae","Enterobacter","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_4",1,"BU71","BU71",97.613,1,"Proteobacteria","Enterobacteriaceae","Enterobacter","Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_22",1,"BAL75","BAL75",97.606,1,"Proteobacteria","Sphingomonadaceae","Novosphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_44",1,"BAL80","BAL80",97.606,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_523",1,"BAK40","BAK40",97.581,1,"Proteobacteria","Oxalobacteraceae",NA,"Root and rhizosphere",FALSE,FALSE,TRUE
+"ASV_619",1,"BS64","BS64",97.403,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,TRUE,FALSE
+"ASV_320",1,"BK54","BK54",97.368,1,"Proteobacteria","Sphingomonadaceae","Sphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_3338",1,"BL47","BL47",97.368,1,"Proteobacteria","Rhizobiaceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_170",1,"BU71","BU71",97.347,1,"Proteobacteria","Erwiniaceae","Pantoea","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_18",1,"BU71","BU71",97.347,1,"Proteobacteria","Enterobacteriaceae",NA,"Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_97",1,"BU71","BU71",97.347,1,"Proteobacteria","Enterobacteriaceae","Enterobacter","Rhizosphere",FALSE,FALSE,FALSE
+"ASV_136",1,"BAL80","BAL80",97.34,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_315",1,"BAL75","BAL75",97.34,1,"Proteobacteria","Sphingomonadaceae","Novosphingobium","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_1336",1,"BAK40","BAK40",97.312,1,"Proteobacteria","Oxalobacteraceae","Noviherbaspirillum","Rhizosphere",FALSE,FALSE,FALSE
+"ASV_324",1,"BAK40","BAK40",97.312,1,"Proteobacteria","Oxalobacteraceae","Duganella","Root",FALSE,TRUE,FALSE
+"ASV_444",1,"BAK40","BAK40",97.312,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",FALSE,FALSE,FALSE
+"ASV_524",1,"BAK40","BAK40",97.312,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",TRUE,TRUE,FALSE
+"ASV_1715",1,"BS64","BS64",97.143,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_389",1,"BS64","BS64",97.143,1,"Actinobacteriota","Streptomycetaceae","Streptomyces","Root",FALSE,FALSE,FALSE
+"ASV_1356",1,"BL06","BL06",97.105,1,"Proteobacteria","Xanthobacteraceae","Afipia","Root",TRUE,FALSE,FALSE
+"ASV_185",1,"BL47","BL47",97.105,1,"Proteobacteria","Rhizobiaceae","Shinella","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_104",1,"BU71","BU71",97.082,1,"Proteobacteria","Enterobacteriaceae","Klebsiella","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_322",1,"BU71","BU71",97.082,1,"Proteobacteria","Enterobacteriaceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_39",1,"BU71","BU71",97.082,1,"Proteobacteria","Yersiniaceae","Serratia","Root and rhizosphere",FALSE,FALSE,FALSE
+"ASV_950",1,"BU71","BU71",97.082,1,"Proteobacteria","Erwiniaceae","Pantoea","Root",FALSE,FALSE,FALSE
+"ASV_1422",1,"BAL80","BAL80",97.074,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_187",1,"BAL75","BAL75",97.074,1,"Proteobacteria","Sphingomonadaceae","Novosphingobium","Root and rhizosphere",FALSE,TRUE,FALSE
+"ASV_480",1,"BAL80","BAL80",97.074,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root and rhizosphere",TRUE,FALSE,FALSE
+"ASV_1385",1,"BAK40","BAK40",97.043,1,"Proteobacteria","Oxalobacteraceae","Noviherbaspirillum","Rhizosphere",FALSE,FALSE,FALSE
+"ASV_2642",1,"BAK40","BAK40",97.043,1,"Proteobacteria","Oxalobacteraceae",NA,"Rhizosphere",FALSE,FALSE,FALSE
+"ASV_409",1,"BAK40","BAK40",97.043,1,"Proteobacteria","Oxalobacteraceae",NA,"Root",TRUE,FALSE,TRUE
+"ASV_475",1,"BAK40","BAK40",97.043,1,"Proteobacteria","Oxalobacteraceae","Massilia","Root and rhizosphere",FALSE,FALSE,FALSE

@@ -1,0 +1,331 @@
+"trait","comparison","stat","lwr","upr","p_adj","significant"
+"height_cm","QL1-1-CK",-4.8,-9.824,0.224,0.0748,FALSE
+"height_cm","BAK40-CK",-2.717,-7.619,2.185,0.766,FALSE
+"height_cm","BAL75-CK",-2.133,-7.035,2.769,0.939,FALSE
+"height_cm","BAL80-CK",-0.527,-5.551,4.497,1,FALSE
+"height_cm","BBB05-CK",-1.467,-6.369,3.435,0.996,FALSE
+"height_cm","BK54-CK",-5.05,-9.952,-0.148,0.0376,TRUE
+"height_cm","BL06-CK",-1.3,-6.467,3.867,0.999,FALSE
+"height_cm","BL47-CK",1.783,-3.119,6.685,0.982,FALSE
+"height_cm","BS64-CK",-3.164,-8.188,1.86,0.603,FALSE
+"height_cm","BU71-CK",-2.891,-7.915,2.133,0.723,FALSE
+"height_cm","BAK40-QL1-1",2.083,-3.2,7.366,0.968,FALSE
+"height_cm","BAL75-QL1-1",2.667,-2.616,7.95,0.854,FALSE
+"height_cm","BAL80-QL1-1",4.273,-1.124,9.669,0.261,FALSE
+"height_cm","BBB05-QL1-1",3.333,-1.95,8.616,0.6,FALSE
+"height_cm","BK54-QL1-1",-0.25,-5.533,5.033,1,FALSE
+"height_cm","BL06-QL1-1",3.5,-2.03,9.03,0.595,FALSE
+"height_cm","BL47-QL1-1",6.583,1.3,11.866,0.00368,TRUE
+"height_cm","BS64-QL1-1",1.636,-3.76,7.033,0.996,FALSE
+"height_cm","BU71-QL1-1",1.909,-3.488,7.306,0.985,FALSE
+"height_cm","BAL75-BAK40",0.583,-4.584,5.75,1,FALSE
+"height_cm","BAL80-BAK40",2.189,-3.094,7.473,0.955,FALSE
+"height_cm","BBB05-BAK40",1.25,-3.917,6.417,0.999,FALSE
+"height_cm","BK54-BAK40",-2.333,-7.5,2.834,0.923,FALSE
+"height_cm","BL06-BAK40",1.417,-4.003,6.836,0.999,FALSE
+"height_cm","BL47-BAK40",4.5,-0.667,9.667,0.149,FALSE
+"height_cm","BS64-BAK40",-0.447,-5.73,4.836,1,FALSE
+"height_cm","BU71-BAK40",-0.174,-5.457,5.109,1,FALSE
+"height_cm","BAL80-BAL75",1.606,-3.677,6.889,0.995,FALSE
+"height_cm","BBB05-BAL75",0.667,-4.5,5.834,1,FALSE
+"height_cm","BK54-BAL75",-2.917,-8.084,2.25,0.746,FALSE
+"height_cm","BL06-BAL75",0.833,-4.586,6.253,1,FALSE
+"height_cm","BL47-BAL75",3.917,-1.25,9.084,0.322,FALSE
+"height_cm","BS64-BAL75",-1.03,-6.313,4.253,1,FALSE
+"height_cm","BU71-BAL75",-0.758,-6.041,4.526,1,FALSE
+"height_cm","BBB05-BAL80",-0.939,-6.223,4.344,1,FALSE
+"height_cm","BK54-BAL80",-4.523,-9.806,0.76,0.167,FALSE
+"height_cm","BL06-BAL80",-0.773,-6.303,4.757,1,FALSE
+"height_cm","BL47-BAL80",2.311,-2.973,7.594,0.937,FALSE
+"height_cm","BS64-BAL80",-2.636,-8.033,2.76,0.878,FALSE
+"height_cm","BU71-BAL80",-2.364,-7.76,3.033,0.936,FALSE
+"height_cm","BK54-BBB05",-3.583,-8.75,1.584,0.457,FALSE
+"height_cm","BL06-BBB05",0.167,-5.253,5.586,1,FALSE
+"height_cm","BL47-BBB05",3.25,-1.917,8.417,0.604,FALSE
+"height_cm","BS64-BBB05",-1.697,-6.98,3.586,0.993,FALSE
+"height_cm","BU71-BBB05",-1.424,-6.707,3.859,0.998,FALSE
+"height_cm","BL06-BK54",3.75,-1.669,9.169,0.46,FALSE
+"height_cm","BL47-BK54",6.833,1.666,12,0.00146,TRUE
+"height_cm","BS64-BK54",1.886,-3.397,7.17,0.984,FALSE
+"height_cm","BU71-BK54",2.159,-3.124,7.442,0.959,FALSE
+"height_cm","BL47-BL06",3.083,-2.336,8.503,0.737,FALSE
+"height_cm","BS64-BL06",-1.864,-7.394,3.666,0.99,FALSE
+"height_cm","BU71-BL06",-1.591,-7.121,3.939,0.997,FALSE
+"height_cm","BS64-BL47",-4.947,-10.23,0.336,0.0881,FALSE
+"height_cm","BU71-BL47",-4.674,-9.957,0.609,0.134,FALSE
+"height_cm","BU71-BS64",0.273,-5.124,5.669,1,FALSE
+"root_length_cm","CK - QL1-1",-0.227,NA,NA,0.846,FALSE
+"root_length_cm","CK - BAK40",-4.311,NA,NA,0.000138,TRUE
+"root_length_cm","QL1-1 - BAK40",-3.784,NA,NA,0.000706,TRUE
+"root_length_cm","CK - BAL75",-3.089,NA,NA,0.00552,TRUE
+"root_length_cm","QL1-1 - BAL75",-2.651,NA,NA,0.0192,TRUE
+"root_length_cm","BAK40 - BAL75",1.159,NA,NA,0.357,FALSE
+"root_length_cm","CK - BAL80",-4.084,NA,NA,0.000226,TRUE
+"root_length_cm","QL1-1 - BAL80",-3.591,NA,NA,0.00121,TRUE
+"root_length_cm","BAK40 - BAL80",0.116,NA,NA,0.908,FALSE
+"root_length_cm","BAL75 - BAL80",-1.017,NA,NA,0.436,FALSE
+"root_length_cm","CK - BBB05",0.63,NA,NA,0.661,FALSE
+"root_length_cm","QL1-1 - BBB05",0.8,NA,NA,0.555,FALSE
+"root_length_cm","BAK40 - BBB05",4.688,NA,NA,3.8e-05,TRUE
+"root_length_cm","BAL75 - BBB05",3.529,NA,NA,0.00144,TRUE
+"root_length_cm","BAL80 - BBB05",4.469,NA,NA,8.66e-05,TRUE
+"root_length_cm","CK - BK54",0.214,NA,NA,0.846,FALSE
+"root_length_cm","QL1-1 - BK54",0.414,NA,NA,0.746,FALSE
+"root_length_cm","BAK40 - BK54",4.293,NA,NA,0.000138,TRUE
+"root_length_cm","BAL75 - BK54",3.134,NA,NA,0.00527,TRUE
+"root_length_cm","BAL80 - BK54",4.083,NA,NA,0.000226,TRUE
+"root_length_cm","BBB05 - BK54",-0.395,NA,NA,0.748,FALSE
+"root_length_cm","CK - BL06",-2.087,NA,NA,0.0725,FALSE
+"root_length_cm","QL1-1 - BL06",-1.744,NA,NA,0.14,FALSE
+"root_length_cm","BAK40 - BL06",1.91,NA,NA,0.103,FALSE
+"root_length_cm","BAL75 - BL06",0.805,NA,NA,0.555,FALSE
+"root_length_cm","BAL80 - BL06",1.761,NA,NA,0.139,FALSE
+"root_length_cm","BBB05 - BL06",-2.559,NA,NA,0.024,TRUE
+"root_length_cm","BK54 - BL06",-2.183,NA,NA,0.0591,FALSE
+"root_length_cm","CK - BL47",-3.67,NA,NA,0.000953,TRUE
+"root_length_cm","QL1-1 - BL47",-3.189,NA,NA,0.00461,TRUE
+"root_length_cm","BAK40 - BL47",0.608,NA,NA,0.664,FALSE
+"root_length_cm","BAL75 - BL47",-0.551,NA,NA,0.681,FALSE
+"root_length_cm","BAL80 - BL47",0.479,NA,NA,0.716,FALSE
+"root_length_cm","BBB05 - BL47",-4.079,NA,NA,0.000226,TRUE
+"root_length_cm","BK54 - BL47",-3.685,NA,NA,0.000953,TRUE
+"root_length_cm","BL06 - BL47",-1.33,NA,NA,0.284,FALSE
+"root_length_cm","CK - BS64",-2.664,NA,NA,0.0192,TRUE
+"root_length_cm","QL1-1 - BS64",-2.269,NA,NA,0.0492,TRUE
+"root_length_cm","BAK40 - BS64",1.466,NA,NA,0.231,FALSE
+"root_length_cm","BAL75 - BS64",0.333,NA,NA,0.782,FALSE
+"root_length_cm","BAL80 - BS64",1.322,NA,NA,0.284,FALSE
+"root_length_cm","BBB05 - BS64",-3.118,NA,NA,0.00527,TRUE
+"root_length_cm","BK54 - BS64",-2.732,NA,NA,0.0165,TRUE
+"root_length_cm","BL06 - BS64",-0.471,NA,NA,0.716,FALSE
+"root_length_cm","BL47 - BS64",0.872,NA,NA,0.527,FALSE
+"root_length_cm","CK - BU71",-4.8,NA,NA,3.48e-05,TRUE
+"root_length_cm","QL1-1 - BU71",-4.258,NA,NA,0.000142,TRUE
+"root_length_cm","BAK40 - BU71",-0.565,NA,NA,0.681,FALSE
+"root_length_cm","BAL75 - BU71",-1.699,NA,NA,0.149,FALSE
+"root_length_cm","BAL80 - BU71",-0.667,NA,NA,0.646,FALSE
+"root_length_cm","BBB05 - BU71",-5.15,NA,NA,1.44e-05,TRUE
+"root_length_cm","BK54 - BU71",-4.764,NA,NA,3.48e-05,TRUE
+"root_length_cm","BL06 - BU71",-2.412,NA,NA,0.0349,TRUE
+"root_length_cm","BL47 - BU71",-1.16,NA,NA,0.357,FALSE
+"root_length_cm","BS64 - BU71",-1.989,NA,NA,0.0886,FALSE
+"nodule_no","QL1-1-CK",-5.879,-20.965,9.207,0.971,FALSE
+"nodule_no","BAK40-CK",-4.25,-18.969,10.469,0.997,FALSE
+"nodule_no","BAL75-CK",3.417,-11.302,18.136,1,FALSE
+"nodule_no","BAL80-CK",7.394,-7.692,22.48,0.875,FALSE
+"nodule_no","BBB05-CK",-4.333,-19.052,10.386,0.997,FALSE
+"nodule_no","BK54-CK",-13.25,-27.969,1.469,0.119,FALSE
+"nodule_no","BL06-CK",-9.233,-24.748,6.282,0.681,FALSE
+"nodule_no","BL47-CK",11.333,-3.386,26.052,0.3,FALSE
+"nodule_no","BS64-CK",1.485,-13.601,16.571,1,FALSE
+"nodule_no","BU71-CK",11.212,-3.874,26.298,0.351,FALSE
+"nodule_no","BAK40-QL1-1",1.629,-14.235,17.493,1,FALSE
+"nodule_no","BAL75-QL1-1",9.295,-6.568,25.159,0.701,FALSE
+"nodule_no","BAL80-QL1-1",13.273,-2.932,29.478,0.218,FALSE
+"nodule_no","BBB05-QL1-1",1.545,-14.318,17.409,1,FALSE
+"nodule_no","BK54-QL1-1",-7.371,-23.235,8.493,0.908,FALSE
+"nodule_no","BL06-QL1-1",-3.355,-19.96,13.251,1,FALSE
+"nodule_no","BL47-QL1-1",17.212,1.348,33.076,0.0218,TRUE
+"nodule_no","BS64-QL1-1",7.364,-8.841,23.569,0.92,FALSE
+"nodule_no","BU71-QL1-1",17.091,0.886,33.296,0.0296,TRUE
+"nodule_no","BAL75-BAK40",7.667,-7.848,23.182,0.87,FALSE
+"nodule_no","BAL80-BAK40",11.644,-4.22,27.508,0.37,FALSE
+"nodule_no","BBB05-BAK40",-0.083,-15.598,15.432,1,FALSE
+"nodule_no","BK54-BAK40",-9,-24.515,6.515,0.713,FALSE
+"nodule_no","BL06-BAK40",-4.983,-21.256,11.289,0.995,FALSE
+"nodule_no","BL47-BAK40",15.583,0.068,31.098,0.048,TRUE
+"nodule_no","BS64-BAK40",5.735,-10.129,21.599,0.983,FALSE
+"nodule_no","BU71-BAK40",15.462,-0.402,31.326,0.063,FALSE
+"nodule_no","BAL80-BAL75",3.977,-11.887,19.841,0.999,FALSE
+"nodule_no","BBB05-BAL75",-7.75,-23.265,7.765,0.862,FALSE
+"nodule_no","BK54-BAL75",-16.667,-32.182,-1.152,0.0243,TRUE
+"nodule_no","BL06-BAL75",-12.65,-28.922,3.622,0.286,FALSE
+"nodule_no","BL47-BAL75",7.917,-7.598,23.432,0.845,FALSE
+"nodule_no","BS64-BAL75",-1.932,-17.796,13.932,1,FALSE
+"nodule_no","BU71-BAL75",7.795,-8.068,23.659,0.874,FALSE
+"nodule_no","BBB05-BAL80",-11.727,-27.591,4.137,0.359,FALSE
+"nodule_no","BK54-BAL80",-20.644,-36.508,-4.78,0.00189,TRUE
+"nodule_no","BL06-BAL80",-16.627,-33.232,-0.022,0.0494,TRUE
+"nodule_no","BL47-BAL80",3.939,-11.924,19.803,0.999,FALSE
+"nodule_no","BS64-BAL80",-5.909,-22.114,10.296,0.982,FALSE
+"nodule_no","BU71-BAL80",3.818,-12.387,20.023,0.999,FALSE
+"nodule_no","BK54-BBB05",-8.917,-24.432,6.598,0.725,FALSE
+"nodule_no","BL06-BBB05",-4.9,-21.172,11.372,0.996,FALSE
+"nodule_no","BL47-BBB05",15.667,0.152,31.182,0.0456,TRUE
+"nodule_no","BS64-BBB05",5.818,-10.046,21.682,0.981,FALSE
+"nodule_no","BU71-BBB05",15.545,-0.318,31.409,0.0601,FALSE
+"nodule_no","BL06-BK54",4.017,-12.256,20.289,0.999,FALSE
+"nodule_no","BL47-BK54",24.583,9.068,40.098,4.42e-05,TRUE
+"nodule_no","BS64-BK54",14.735,-1.129,30.599,0.0939,FALSE
+"nodule_no","BU71-BK54",24.462,8.598,40.326,8.03e-05,TRUE
+"nodule_no","BL47-BL06",20.567,4.294,36.839,0.00298,TRUE
+"nodule_no","BS64-BL06",10.718,-5.887,27.323,0.566,FALSE
+"nodule_no","BU71-BL06",20.445,3.84,37.051,0.00437,TRUE
+"nodule_no","BS64-BL47",-9.848,-25.712,6.015,0.623,FALSE
+"nodule_no","BU71-BL47",-0.121,-15.985,15.743,1,FALSE
+"nodule_no","BU71-BS64",9.727,-6.478,25.932,0.669,FALSE
+"fresh_weight_g","QL1-1-CK",-3.602,-7.187,-0.018,0.0478,TRUE
+"fresh_weight_g","BAK40-CK",-1.693,-5.191,1.804,0.884,FALSE
+"fresh_weight_g","BAL75-CK",-1.993,-5.491,1.504,0.735,FALSE
+"fresh_weight_g","BAL80-CK",-0.339,-3.924,3.246,1,FALSE
+"fresh_weight_g","BBB05-CK",-2.343,-5.841,1.154,0.51,FALSE
+"fresh_weight_g","BK54-CK",-3.56,-7.058,-0.062,0.0423,TRUE
+"fresh_weight_g","BL06-CK",-1.433,-5.12,2.253,0.971,FALSE
+"fresh_weight_g","BL47-CK",1.015,-2.483,4.513,0.997,FALSE
+"fresh_weight_g","BS64-CK",-1.566,-5.151,2.019,0.937,FALSE
+"fresh_weight_g","BU71-CK",-1.284,-4.869,2.301,0.984,FALSE
+"fresh_weight_g","BAK40-QL1-1",1.909,-1.861,5.679,0.851,FALSE
+"fresh_weight_g","BAL75-QL1-1",1.609,-2.161,5.379,0.946,FALSE
+"fresh_weight_g","BAL80-QL1-1",3.264,-0.587,7.114,0.178,FALSE
+"fresh_weight_g","BBB05-QL1-1",1.259,-2.511,5.029,0.991,FALSE
+"fresh_weight_g","BK54-QL1-1",0.042,-3.727,3.812,1,FALSE
+"fresh_weight_g","BL06-QL1-1",2.169,-1.777,6.115,0.775,FALSE
+"fresh_weight_g","BL47-QL1-1",4.617,0.848,8.387,0.00471,TRUE
+"fresh_weight_g","BS64-QL1-1",2.036,-1.814,5.887,0.814,FALSE
+"fresh_weight_g","BU71-QL1-1",2.318,-1.533,6.169,0.665,FALSE
+"fresh_weight_g","BAL75-BAK40",-0.3,-3.987,3.387,1,FALSE
+"fresh_weight_g","BAL80-BAK40",1.355,-2.415,5.124,0.984,FALSE
+"fresh_weight_g","BBB05-BAK40",-0.65,-4.337,3.037,1,FALSE
+"fresh_weight_g","BK54-BAK40",-1.867,-5.553,1.82,0.851,FALSE
+"fresh_weight_g","BL06-BAK40",0.26,-3.607,4.127,1,FALSE
+"fresh_weight_g","BL47-BAK40",2.708,-0.978,6.395,0.368,FALSE
+"fresh_weight_g","BS64-BAK40",0.127,-3.642,3.897,1,FALSE
+"fresh_weight_g","BU71-BAK40",0.409,-3.361,4.179,1,FALSE
+"fresh_weight_g","BAL80-BAL75",1.655,-2.115,5.424,0.935,FALSE
+"fresh_weight_g","BBB05-BAL75",-0.35,-4.037,3.337,1,FALSE
+"fresh_weight_g","BK54-BAL75",-1.567,-5.253,2.12,0.947,FALSE
+"fresh_weight_g","BL06-BAL75",0.56,-3.307,4.427,1,FALSE
+"fresh_weight_g","BL47-BAL75",3.008,-0.678,6.695,0.222,FALSE
+"fresh_weight_g","BS64-BAL75",0.427,-3.342,4.197,1,FALSE
+"fresh_weight_g","BU71-BAL75",0.709,-3.061,4.479,1,FALSE
+"fresh_weight_g","BBB05-BAL80",-2.005,-5.774,1.765,0.809,FALSE
+"fresh_weight_g","BK54-BAL80",-3.221,-6.991,0.548,0.169,FALSE
+"fresh_weight_g","BL06-BAL80",-1.095,-5.04,2.851,0.998,FALSE
+"fresh_weight_g","BL47-BAL80",1.354,-2.416,5.123,0.984,FALSE
+"fresh_weight_g","BS64-BAL80",-1.227,-5.078,2.623,0.993,FALSE
+"fresh_weight_g","BU71-BAL80",-0.945,-4.796,2.905,0.999,FALSE
+"fresh_weight_g","BK54-BBB05",-1.217,-4.903,2.47,0.991,FALSE
+"fresh_weight_g","BL06-BBB05",0.91,-2.957,4.777,0.999,FALSE
+"fresh_weight_g","BL47-BBB05",3.358,-0.328,7.045,0.109,FALSE
+"fresh_weight_g","BS64-BBB05",0.777,-2.992,4.547,1,FALSE
+"fresh_weight_g","BU71-BBB05",1.059,-2.711,4.829,0.998,FALSE
+"fresh_weight_g","BL06-BK54",2.127,-1.74,5.993,0.775,FALSE
+"fresh_weight_g","BL47-BK54",4.575,0.888,8.262,0.00391,TRUE
+"fresh_weight_g","BS64-BK54",1.994,-1.776,5.764,0.814,FALSE
+"fresh_weight_g","BU71-BK54",2.276,-1.494,6.045,0.662,FALSE
+"fresh_weight_g","BL47-BL06",2.448,-1.418,6.315,0.595,FALSE
+"fresh_weight_g","BS64-BL06",-0.133,-4.079,3.813,1,FALSE
+"fresh_weight_g","BU71-BL06",0.149,-3.797,4.095,1,FALSE
+"fresh_weight_g","BS64-BL47",-2.581,-6.351,1.189,0.476,FALSE
+"fresh_weight_g","BU71-BL47",-2.299,-6.069,1.47,0.648,FALSE
+"fresh_weight_g","BU71-BS64",0.282,-3.569,4.133,1,FALSE
+"spad_mean","CK - QL1-1",2.186,NA,NA,0.265,FALSE
+"spad_mean","CK - BAK40",2.195,NA,NA,0.265,FALSE
+"spad_mean","QL1-1 - BAK40",-0.042,NA,NA,0.984,FALSE
+"spad_mean","CK - BAL75",1.262,NA,NA,0.588,FALSE
+"spad_mean","QL1-1 - BAL75",-0.907,NA,NA,0.739,FALSE
+"spad_mean","BAK40 - BAL75",-0.885,NA,NA,0.739,FALSE
+"spad_mean","CK - BAL80",2.255,NA,NA,0.265,FALSE
+"spad_mean","QL1-1 - BAL80",0.065,NA,NA,0.984,FALSE
+"spad_mean","BAK40 - BAL80",0.108,NA,NA,0.984,FALSE
+"spad_mean","BAL75 - BAL80",0.973,NA,NA,0.739,FALSE
+"spad_mean","CK - BBB05",0.619,NA,NA,0.764,FALSE
+"spad_mean","QL1-1 - BBB05",-1.504,NA,NA,0.495,FALSE
+"spad_mean","BAK40 - BBB05",-1.495,NA,NA,0.495,FALSE
+"spad_mean","BAL75 - BBB05",-0.61,NA,NA,0.764,FALSE
+"spad_mean","BAL80 - BBB05",-1.57,NA,NA,0.495,FALSE
+"spad_mean","CK - BK54",3.209,NA,NA,0.0732,FALSE
+"spad_mean","QL1-1 - BK54",0.899,NA,NA,0.739,FALSE
+"spad_mean","BAK40 - BK54",0.963,NA,NA,0.739,FALSE
+"spad_mean","BAL75 - BK54",1.847,NA,NA,0.495,FALSE
+"spad_mean","BAL80 - BK54",0.833,NA,NA,0.742,FALSE
+"spad_mean","BBB05 - BK54",2.457,NA,NA,0.265,FALSE
+"spad_mean","CK - BL06",0.834,NA,NA,0.742,FALSE
+"spad_mean","QL1-1 - BL06",-1.258,NA,NA,0.588,FALSE
+"spad_mean","BAK40 - BL06",-1.243,NA,NA,0.588,FALSE
+"spad_mean","BAL75 - BL06",-0.378,NA,NA,0.844,FALSE
+"spad_mean","BAL80 - BL06",-1.323,NA,NA,0.588,FALSE
+"spad_mean","BBB05 - BL06",0.219,NA,NA,0.928,FALSE
+"spad_mean","BK54 - BL06",-2.184,NA,NA,0.265,FALSE
+"spad_mean","CK - BL47",1.707,NA,NA,0.495,FALSE
+"spad_mean","QL1-1 - BL47",-0.494,NA,NA,0.794,FALSE
+"spad_mean","BAK40 - BL47",-0.462,NA,NA,0.805,FALSE
+"spad_mean","BAL75 - BL47",0.422,NA,NA,0.822,FALSE
+"spad_mean","BAL80 - BL47",-0.56,NA,NA,0.764,FALSE
+"spad_mean","BBB05 - BL47",1.032,NA,NA,0.739,FALSE
+"spad_mean","BK54 - BL47",-1.425,NA,NA,0.53,FALSE
+"spad_mean","BL06 - BL47",0.791,NA,NA,0.761,FALSE
+"spad_mean","CK - BS64",1.617,NA,NA,0.495,FALSE
+"spad_mean","QL1-1 - BS64",-0.579,NA,NA,0.764,FALSE
+"spad_mean","BAK40 - BS64",-0.548,NA,NA,0.764,FALSE
+"spad_mean","BAL75 - BS64",0.336,NA,NA,0.862,FALSE
+"spad_mean","BAL80 - BS64",-0.644,NA,NA,0.764,FALSE
+"spad_mean","BBB05 - BS64",0.946,NA,NA,0.739,FALSE
+"spad_mean","BK54 - BS64",-1.511,NA,NA,0.495,FALSE
+"spad_mean","BL06 - BS64",0.707,NA,NA,0.764,FALSE
+"spad_mean","BL47 - BS64",-0.086,NA,NA,0.984,FALSE
+"spad_mean","CK - BU71",1.558,NA,NA,0.495,FALSE
+"spad_mean","QL1-1 - BU71",-0.584,NA,NA,0.764,FALSE
+"spad_mean","BAK40 - BU71",-0.555,NA,NA,0.764,FALSE
+"spad_mean","BAL75 - BU71",0.311,NA,NA,0.866,FALSE
+"spad_mean","BAL80 - BU71",-0.649,NA,NA,0.764,FALSE
+"spad_mean","BBB05 - BU71",0.907,NA,NA,0.739,FALSE
+"spad_mean","BK54 - BU71",-1.496,NA,NA,0.495,FALSE
+"spad_mean","BL06 - BU71",0.674,NA,NA,0.764,FALSE
+"spad_mean","BL47 - BU71",-0.102,NA,NA,0.984,FALSE
+"spad_mean","BS64 - BU71",-0.018,NA,NA,0.986,FALSE
+"disease_grade","CK - QL1-1",-2.647,NA,NA,0.0203,TRUE
+"disease_grade","CK - BAK40",-3.168,NA,NA,0.00719,TRUE
+"disease_grade","QL1-1 - BAK40",-0.422,NA,NA,0.861,FALSE
+"disease_grade","CK - BAL75",0.882,NA,NA,0.594,FALSE
+"disease_grade","QL1-1 - BAL75",3.336,NA,NA,0.0052,TRUE
+"disease_grade","BAK40 - BAL75",3.842,NA,NA,0.00335,TRUE
+"disease_grade","CK - BAL80",-0.888,NA,NA,0.594,FALSE
+"disease_grade","QL1-1 - BAL80",1.638,NA,NA,0.192,FALSE
+"disease_grade","BAK40 - BAL80",2.095,NA,NA,0.0765,FALSE
+"disease_grade","BAL75 - BAL80",-1.663,NA,NA,0.189,FALSE
+"disease_grade","CK - BBB05",-2.898,NA,NA,0.0119,TRUE
+"disease_grade","QL1-1 - BBB05",-0.172,NA,NA,0.922,FALSE
+"disease_grade","BAK40 - BBB05",0.256,NA,NA,0.914,FALSE
+"disease_grade","BAL75 - BBB05",-3.586,NA,NA,0.0043,TRUE
+"disease_grade","BAL80 - BBB05",-1.845,NA,NA,0.133,FALSE
+"disease_grade","CK - BK54",-3.525,NA,NA,0.0043,TRUE
+"disease_grade","QL1-1 - BK54",-0.753,NA,NA,0.671,FALSE
+"disease_grade","BAK40 - BK54",-0.339,NA,NA,0.894,FALSE
+"disease_grade","BAL75 - BK54",-4.181,NA,NA,0.0016,TRUE
+"disease_grade","BAL80 - BK54",-2.426,NA,NA,0.0349,TRUE
+"disease_grade","BBB05 - BK54",-0.595,NA,NA,0.778,FALSE
+"disease_grade","CK - BL06",0.273,NA,NA,0.914,FALSE
+"disease_grade","QL1-1 - BL06",2.66,NA,NA,0.0203,TRUE
+"disease_grade","BAK40 - BL06",3.126,NA,NA,0.00719,TRUE
+"disease_grade","BAL75 - BL06",-0.537,NA,NA,0.813,FALSE
+"disease_grade","BAL80 - BL06",1.062,NA,NA,0.512,FALSE
+"disease_grade","BBB05 - BL06",2.882,NA,NA,0.0119,TRUE
+"disease_grade","BK54 - BL06",3.449,NA,NA,0.00442,TRUE
+"disease_grade","CK - BL47",0.387,NA,NA,0.873,FALSE
+"disease_grade","QL1-1 - BL47",2.876,NA,NA,0.0119,TRUE
+"disease_grade","BAK40 - BL47",3.373,NA,NA,0.00512,TRUE
+"disease_grade","BAL75 - BL47",-0.47,NA,NA,0.857,FALSE
+"disease_grade","BAL80 - BL47",1.203,NA,NA,0.42,FALSE
+"disease_grade","BBB05 - BL47",3.116,NA,NA,0.00719,TRUE
+"disease_grade","BK54 - BL47",3.711,NA,NA,0.00378,TRUE
+"disease_grade","BL06 - BL47",0.09,NA,NA,0.941,FALSE
+"disease_grade","CK - BS64",0.162,NA,NA,0.922,FALSE
+"disease_grade","QL1-1 - BS64",2.668,NA,NA,0.0203,TRUE
+"disease_grade","BAK40 - BS64",3.159,NA,NA,0.00719,TRUE
+"disease_grade","BAL75 - BS64",-0.683,NA,NA,0.716,FALSE
+"disease_grade","BAL80 - BS64",0.994,NA,NA,0.55,FALSE
+"disease_grade","BBB05 - BS64",2.903,NA,NA,0.0119,TRUE
+"disease_grade","BK54 - BS64",3.498,NA,NA,0.0043,TRUE
+"disease_grade","BL06 - BS64",-0.114,NA,NA,0.941,FALSE
+"disease_grade","BL47 - BS64",-0.213,NA,NA,0.914,FALSE
+"disease_grade","CK - BU71",-0.073,NA,NA,0.941,FALSE
+"disease_grade","QL1-1 - BU71",2.396,NA,NA,0.0365,TRUE
+"disease_grade","BAK40 - BU71",2.87,NA,NA,0.0119,TRUE
+"disease_grade","BAL75 - BU71",-0.888,NA,NA,0.594,FALSE
+"disease_grade","BAL80 - BU71",0.758,NA,NA,0.671,FALSE
+"disease_grade","BBB05 - BU71",2.619,NA,NA,0.0211,TRUE
+"disease_grade","BK54 - BU71",3.201,NA,NA,0.00719,TRUE
+"disease_grade","BL06 - BU71",-0.322,NA,NA,0.894,FALSE
+"disease_grade","BL47 - BU71",-0.429,NA,NA,0.861,FALSE
+"disease_grade","BS64 - BU71",-0.22,NA,NA,0.914,FALSE

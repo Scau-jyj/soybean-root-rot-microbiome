@@ -1,0 +1,4 @@
+root=1238
+maxd=0.5907246944890958
+ntips=620
+ninternal=619

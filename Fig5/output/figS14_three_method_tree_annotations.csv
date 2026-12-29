@@ -1,0 +1,197 @@
+"ASV","Phylum","Family","Genus","in_M2","in_M3","log2FC","direction","periods","niches_M2","min_padj","disease_shift","fusarium_rho","fusarium_niche","fusarium_block","fusarium_q","athelia_rho","athelia_niche","athelia_block","athelia_q","matched9","matched9_strains","matched9_n_strain","matched9_genus","tip_order"
+"ASV_232","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,TRUE,8.26882430595662,"G enriched","Maturity","Root",0.000161074643556708,"up",,,,,0.518422863745567,"Root","All",6.32730837643485e-06,FALSE,,,FALSE,1
+"ASV_56","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,0.430356605181183,"Root","Maturity",0.0201041606845136,0.462353268396102,"Rhizosphere","Maturity",0.0031137708345256,FALSE,,,FALSE,2
+"ASV_261","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,TRUE,23.0738467012374,"G enriched","Maturity","Root",6.89517587790313e-16,"up",0.420095770648652,"Root","Maturity",0.0238518742051436,0.564841063409053,"Root","Maturity",2.14155122178383e-05,FALSE,,,FALSE,3
+"ASV_182","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.536718738133655,"Root","Maturity",6.89147570895979e-05,FALSE,,,FALSE,4
+"ASV_144","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.452705637013241,"Root","Maturity",0.00191735671712169,FALSE,,,FALSE,5
+"ASV_45","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,TRUE,3.83903450007665,"G enriched","Maturity","Root",0.003619639450918,"up",,,,,0.432772349548344,"Root","All",0.000421935096150519,FALSE,,,FALSE,6
+"ASV_149","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,FALSE,6.38333506174065,"G enriched","Maturity","Root",0.0134401863101303,"up",,,,,,,,,FALSE,,,FALSE,7
+"ASV_81","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,FALSE,26.082053062168,"Healthy enriched","Maturity","Root",3.24475204188233e-15,"down",,,,,,,,,FALSE,,,FALSE,8
+"ASV_164","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.505916983056699,"Root","Maturity",0.000251836265635707,FALSE,,,FALSE,9
+"ASV_520","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.417721772037949,"Rhizosphere","Maturity",0.00939014314021001,FALSE,,,FALSE,10
+"ASV_29","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,TRUE,8.10385821300324,"G enriched","Podding,Maturity","Root,Rhizosphere",0.00815623989319571,"up",,,,,0.576198542202588,"Root","Maturity",1.30648471486394e-05,FALSE,,,FALSE,11
+"ASV_581","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.437249379864541,"Root","Maturity",0.00298897657117191,FALSE,,,FALSE,12
+"ASV_308","Bacteroidota","Flavobacteriaceae","Flavobacterium",TRUE,FALSE,22.3557886442033,"G enriched","Maturity","Root",1.4932307106636e-12,"up",,,,,,,,,FALSE,,,FALSE,13
+"ASV_172","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.436255524793056,"Root","All",0.000363454977941378,FALSE,,,FALSE,14
+"ASV_203","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.415169012509255,"Root","Maturity",0.00589265616690673,FALSE,,,FALSE,15
+"ASV_357","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.560286449243368,"Rhizosphere","Maturity",6.79111741277872e-05,FALSE,,,FALSE,16
+"ASV_179","Bacteroidota","Flavobacteriaceae","Flavobacterium",FALSE,TRUE,,,,,,,,,,,0.461124474577343,"Root","Maturity",0.00138308556432064,FALSE,,,FALSE,17
+"ASV_54","Bacteroidota","Weeksellaceae","Chryseobacterium",TRUE,TRUE,23.3735288480655,"G enriched","Maturity","Root",1.82066284337323e-23,"up",,,,,0.543237587722248,"Root","All",1.47187236897245e-06,FALSE,,,FALSE,18
+"ASV_63","Bacteroidota","Weeksellaceae","Chryseobacterium",TRUE,FALSE,25.9552534544515,"Healthy enriched","Maturity","Root",4.36132550471057e-19,"down",,,,,,,,,FALSE,,,FALSE,19
+"ASV_82","Bacteroidota","Weeksellaceae","Chryseobacterium",TRUE,FALSE,25.1974192188628,"G enriched","Maturity","Root,Rhizosphere",1.55605931663153e-19,"up",,,,,,,,,FALSE,,,FALSE,20
+"ASV_159","Bacteroidota","Weeksellaceae","Chryseobacterium",FALSE,TRUE,,,,,,,,,,,0.452660326185294,"Rhizosphere","Maturity",0.00408119561034323,FALSE,,,FALSE,21
+"ASV_68","Bacteroidota","Weeksellaceae","Chryseobacterium",FALSE,TRUE,,,,,,,,,,,0.501678658079858,"Root","Maturity",0.000285243624121656,FALSE,,,FALSE,22
+"ASV_605","Bacteroidota","Weeksellaceae","Chryseobacterium",TRUE,FALSE,19.568613697412,"G enriched","Maturity","Rhizosphere",4.16360383964061e-08,"up",,,,,,,,,FALSE,,,FALSE,23
+"ASV_570","Bacteroidota","Weeksellaceae","Chryseobacterium",FALSE,TRUE,,,,,,,,,,,0.450144608445575,"Root","Maturity",0.00196026770049064,FALSE,,,FALSE,24
+"ASV_263","Bacteroidota","Sphingobacteriaceae","Sphingobacterium",TRUE,FALSE,21.1114096121395,"G enriched","Podding","Root",1.58761403468547e-08,"up",,,,,,,,,FALSE,,,FALSE,25
+"ASV_1340","Bacteroidota","Sphingobacteriaceae","Sphingobacterium",TRUE,FALSE,21.4054534648821,"G enriched","Podding","Rhizosphere",1.09211251855863e-09,"up",,,,,,,,,FALSE,,,FALSE,26
+"ASV_177","Bacteroidota","Sphingobacteriaceae","Sphingobacterium",TRUE,FALSE,22.3103348080935,"G enriched","Podding","Root",6.02285916711157e-09,"up",,,,,,,,,FALSE,,,FALSE,27
+"ASV_213","Bacteroidota","Sphingobacteriaceae","Sphingobacterium",TRUE,FALSE,21.4951974756606,"G enriched","Podding","Root",1.14886847988966e-08,"up",,,,,,,,,FALSE,,,FALSE,28
+"ASV_528","Bacteroidota","Sphingobacteriaceae","Sphingobacterium",TRUE,TRUE,6.76411737416602,"G enriched","Maturity","Rhizosphere",0.000974929084274467,"up",,,,,0.45201167239647,"Root","All",0.000184910081038199,FALSE,,,FALSE,29
+"ASV_827","Verrucomicrobiota",,,TRUE,FALSE,6.21398571250706,"G enriched","Maturity","Rhizosphere",0.00125345386277566,"up",,,,,,,,,FALSE,,,FALSE,30
+"ASV_1733","Bdellovibrionota","0319-6G20","0319-6G20",FALSE,TRUE,,,,,,,-0.459029604566815,"Root","Maturity",0.0124771174118498,,,,,FALSE,,,FALSE,31
+"ASV_683","Chloroflexi","Roseiflexaceae","uncultured",TRUE,FALSE,6.00714741196144,"G enriched","Maturity","Rhizosphere",1.62576886735307e-07,"up",,,,,,,,,FALSE,,,FALSE,32
+"ASV_206","Chloroflexi","C0119","C0119",FALSE,TRUE,,,,,,,,,,,-0.41511453262215,"Root","Maturity",0.00589265616690673,FALSE,,,FALSE,33
+"ASV_625","Patescibacteria","Saccharimonadales","Saccharimonadales",TRUE,FALSE,5.90139788215157,"G enriched","Maturity","Rhizosphere",2.0263130086945e-09,"up",,,,,,,,,FALSE,,,FALSE,34
+"ASV_597","Myxococcota","bacteriap25","bacteriap25",TRUE,FALSE,6.64188239024963,"G enriched","Maturity","Rhizosphere",2.74378347657264e-06,"up",,,,,,,,,FALSE,,,FALSE,35
+"ASV_1445","Sva0485","Sva0485","Sva0485",FALSE,TRUE,,,,,,,,,,,0.409352002582647,"Rhizosphere","Maturity",0.0118380845125635,FALSE,,,FALSE,36
+"ASV_1086","Myxococcota","Haliangiaceae","Haliangium",FALSE,TRUE,,,,,,,0.40048379551074,"Rhizosphere","All",0.0244776801546211,,,,,FALSE,,,FALSE,37
+"ASV_640","Myxococcota","Polyangiaceae","Pajaroellobacter",FALSE,TRUE,,,,,,,,,,,-0.461117891345576,"Root","Maturity",0.00138308556432064,FALSE,,,FALSE,38
+"ASV_940","Actinobacteriota","Frankiaceae","Jatrophihabitans",TRUE,FALSE,5.45017029503301,"G enriched","Maturity","Rhizosphere",5.66504270519664e-05,"up",,,,,,,,,FALSE,,,FALSE,39
+"ASV_612","Actinobacteriota","Frankiaceae","Jatrophihabitans",FALSE,TRUE,,,,,,,,,,,-0.407387793553647,"Root","Maturity",0.00707394374388171,FALSE,,,FALSE,40
+"ASV_1485","Actinobacteriota","Micromonosporaceae","Actinoplanes",TRUE,FALSE,6.73096202856355,"Healthy enriched","Maturity","Root",0.0280058679160272,"down",,,,,,,,,FALSE,,,FALSE,41
+"ASV_1393","Actinobacteriota","Thermomonosporaceae","Actinocorallia",FALSE,TRUE,,,,,,,,,,,0.408168424001245,"Root","Maturity",0.00707394374388171,FALSE,,,FALSE,42
+"ASV_935","Actinobacteriota","Microbacteriaceae","Microbacterium",TRUE,TRUE,6.30153824920426,"G enriched","Maturity","Root",0.00898152884975998,"up",,,,,0.423480275320847,"Root","Maturity",0.00466079254877149,FALSE,,,FALSE,43
+"ASV_642","Actinobacteriota","Microbacteriaceae","Microbacterium",FALSE,TRUE,,,,,,,,,,,0.47806568708315,"Rhizosphere","Maturity",0.00203530960461371,FALSE,,,FALSE,44
+"ASV_123","Actinobacteriota","Microbacteriaceae","Microbacterium",TRUE,TRUE,3.55224830285391,"G enriched","Maturity","Root",0.00268826365047482,"up",,,,,0.521611988156514,"Root","Maturity",0.000137697594964335,FALSE,,,FALSE,45
+"ASV_223","Actinobacteriota","Microbacteriaceae",,TRUE,TRUE,5.64168531086683,"G enriched","Maturity","Root",1.05411678863568e-05,"up",,,,,0.472071685817184,"Rhizosphere","Maturity",0.00240834972568702,FALSE,,,FALSE,46
+"ASV_425","Actinobacteriota","Microbacteriaceae","Curtobacterium",TRUE,FALSE,5.61652370253479,"G enriched","Maturity","Rhizosphere",0.0120316701711761,"up",,,,,,,,,FALSE,,,FALSE,47
+"ASV_105","Actinobacteriota","Microbacteriaceae","Leifsonia",FALSE,TRUE,,,,,,,,,,,0.633494870130416,"Rhizosphere","Maturity",1.28467128092635e-06,FALSE,,,FALSE,48
+"ASV_218","Actinobacteriota","Micrococcaceae","Pseudarthrobacter",TRUE,FALSE,4.101186803866,"G enriched","Maturity","Rhizosphere",0.0163061674728699,"up",,,,,,,,,FALSE,,,FALSE,49
+"ASV_561","Actinobacteriota","Micrococcaceae",,TRUE,FALSE,6.05011023046715,"G enriched","Maturity","Rhizosphere",0.00171059977379335,"up",,,,,,,,,FALSE,,,FALSE,50
+"ASV_184","Actinobacteriota","Micrococcaceae","Sinomonas",TRUE,FALSE,6.41645242345975,"G enriched","Maturity","Rhizosphere",0.0101726850046171,"up",,,,,,,,,FALSE,,,FALSE,51
+"ASV_325","Actinobacteriota","Promicromonosporaceae","Promicromonospora",TRUE,FALSE,20.6677447600683,"G enriched","Maturity","Root",1.71921550618991e-09,"up",,,,,,,,,FALSE,,,FALSE,52
+"ASV_857","Actinobacteriota","Promicromonosporaceae","Promicromonospora",TRUE,FALSE,23.124702353047,"G enriched","Maturity","Root",4.26967434473011e-20,"up",,,,,,,,,FALSE,,,FALSE,53
+"ASV_1773","Actinobacteriota","Mycobacteriaceae","Mycobacterium",FALSE,TRUE,,,,,,,-0.517941054109208,"Root","Maturity",0.00158098314177996,,,,,FALSE,,,FALSE,54
+"ASV_787","Actinobacteriota","Mycobacteriaceae","Mycobacterium",FALSE,TRUE,,,,,,,-0.4429100814156,"Root","Maturity",0.0162660818302612,,,,,FALSE,,,FALSE,55
+"ASV_507","Actinobacteriota","Mycobacteriaceae","Mycobacterium",FALSE,TRUE,,,,,,,-0.436014372106845,"Root","Maturity",0.0183886385031621,,,,,FALSE,,,FALSE,56
+"ASV_111","Actinobacteriota","Mycobacteriaceae","Mycobacterium",FALSE,TRUE,,,,,,,,,,,0.422042033875235,"Root","Maturity",0.00481636893219875,FALSE,,,FALSE,57
+"ASV_150","Actinobacteriota","Nocardiaceae","Rhodococcus",TRUE,FALSE,5.25348853735451,"G enriched","Maturity","Root,Rhizosphere",0.000516442887228187,"up",,,,,,,,,FALSE,,,FALSE,58
+"ASV_163","Actinobacteriota","Streptomycetaceae","Streptomyces",TRUE,FALSE,21.3772383714634,"G enriched","Podding","Rhizosphere",1.13194540582198e-09,"up",,,,,,,,,FALSE,,,FALSE,59
+"ASV_619","Actinobacteriota","Streptomycetaceae","Streptomyces",TRUE,FALSE,6.10522182498908,"G enriched","Maturity","Root",0.041019211722649,"up",,,,,,,,,TRUE,"BS64",1,TRUE,60
+"ASV_319","Actinobacteriota","Streptomycetaceae","Streptomyces",TRUE,FALSE,9.01646011492513,"G enriched","Podding","Root",0.0358046453448195,"up",,,,,,,,,TRUE,"BS64",1,TRUE,61
+"ASV_139","Actinobacteriota","Streptomycetaceae","Streptomyces",TRUE,FALSE,3.14074356519635,"G enriched","Maturity","Root",0.00815623989319571,"up",,,,,,,,,TRUE,"BS64",1,TRUE,62
+"ASV_541","Actinobacteriota","uncultured","uncultured",TRUE,FALSE,6.68515398155221,"G enriched","Maturity","Rhizosphere",0.00158837303869414,"up",,,,,,,,,FALSE,,,FALSE,63
+"ASV_493","Actinobacteriota","67-14","67-14",FALSE,TRUE,,,,,,,0.423117747416178,"Rhizosphere","All",0.0244776801546211,,,,,FALSE,,,FALSE,64
+"ASV_26","Proteobacteria","Pseudomonadaceae","Pseudomonas",TRUE,FALSE,21.7028914141483,"G enriched","Maturity","Root",1.86888489767756e-10,"up",,,,,,,,,FALSE,,,FALSE,65
+"ASV_871","Proteobacteria","Pseudomonadaceae","Pseudomonas",TRUE,FALSE,21.2102084269025,"G enriched","Maturity","Rhizosphere",2.0263130086945e-09,"up",,,,,,,,,FALSE,,,FALSE,66
+"ASV_7","Proteobacteria","Pseudomonadaceae","Pseudomonas",TRUE,TRUE,22.4588481381887,"G enriched","Seedling","Rhizosphere",4.36502125584157e-09,"up",,,,,-0.442187886252606,"Rhizosphere","Maturity",0.0044887491384374,FALSE,,,FALSE,67
+"ASV_15","Proteobacteria","Erwiniaceae",,TRUE,FALSE,21.9400085901538,"G enriched","Podding","Rhizosphere",1.07050858792925e-09,"up",,,,,,,,,TRUE,"BU71",1,FALSE,68
+"ASV_49","Proteobacteria","Erwiniaceae",,TRUE,FALSE,21.7665297948481,"G enriched","Podding","Rhizosphere",1.07050858792925e-09,"up",,,,,,,,,TRUE,"BU71",1,FALSE,69
+"ASV_98","Proteobacteria","Erwiniaceae",,FALSE,TRUE,,,,,,,,,,,-0.408632574125636,"Root","Maturity",0.00707394374388171,TRUE,"BU71",1,FALSE,70
+"ASV_23","Proteobacteria","Enterobacteriaceae",,TRUE,FALSE,22.8962965840232,"G enriched","Maturity","Root,Rhizosphere",7.53351070784079e-13,"up",,,,,,,,,TRUE,"BU71",1,FALSE,71
+"ASV_65","Proteobacteria","Enterobacteriaceae",,TRUE,FALSE,7.41549427364535,"G enriched","Maturity","Root,Rhizosphere",0.000162923675385865,"up",,,,,,,,,TRUE,"BU71",1,FALSE,72
+"ASV_189","Proteobacteria","Enterobacteriaceae",,TRUE,FALSE,25.1937050860949,"G enriched","Maturity","Rhizosphere",4.07493124294598e-13,"up",,,,,,,,,TRUE,"BU71",1,FALSE,73
+"ASV_4","Proteobacteria","Enterobacteriaceae","Enterobacter",TRUE,FALSE,3.76521669640972,"G enriched","Maturity","Rhizosphere",0.0258863967295429,"up",,,,,,,,,TRUE,"BU71",1,FALSE,74
+"ASV_48","Proteobacteria","Erwiniaceae","Pantoea",FALSE,TRUE,,,,,,,-0.47895002103377,"Root","Maturity",0.00692387482113336,,,,,TRUE,"BU71",1,TRUE,75
+"ASV_64","Proteobacteria","Xanthomonadaceae","Stenotrophomonas",TRUE,FALSE,3.47732041946456,"G enriched","Maturity","Root",0.0474075689482558,"up",,,,,,,,,FALSE,,,FALSE,76
+"ASV_281","Proteobacteria","Xanthomonadaceae","Stenotrophomonas",TRUE,FALSE,6.07386033652311,"G enriched","Maturity","Root",0.0377489049536147,"up",,,,,,,,,FALSE,,,FALSE,77
+"ASV_452","Proteobacteria","Xanthomonadaceae","Stenotrophomonas",FALSE,TRUE,,,,,,,,,,,0.407509854018128,"Root","Maturity",0.00707394374388171,FALSE,,,FALSE,78
+"ASV_350","Proteobacteria","Xanthomonadaceae","Pseudoxanthomonas",TRUE,FALSE,4.45576048687052,"G enriched","Maturity","Root",0.0302893091898208,"up",,,,,,,,,FALSE,,,FALSE,79
+"ASV_46","Proteobacteria","Rhodanobacteraceae","Dyella",FALSE,TRUE,,,,,,,,,,,0.587003510808828,"Root","All",7.06380192167802e-08,FALSE,,,FALSE,80
+"ASV_765","Proteobacteria","Burkholderiaceae",,TRUE,FALSE,8.13241999984987,"G enriched","Maturity","Root",0.00351122834333554,"up",,,,,,,,,FALSE,,,FALSE,81
+"ASV_1256","Proteobacteria","Burkholderiaceae","uncultured",TRUE,FALSE,5.45622660239226,"Healthy enriched","Maturity","Root",0.0166232813989333,"down",,,,,,,,,FALSE,,,FALSE,82
+"ASV_6","Proteobacteria","Burkholderiaceae",,FALSE,TRUE,,,,,,,-0.400508071258602,"Root","Maturity",0.0349400117009608,,,,,FALSE,,,FALSE,83
+"ASV_193","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,21.924357998624,"G enriched","Maturity","Root",1.31457244531285e-10,"up",,,,,,,,,FALSE,,,FALSE,84
+"ASV_440","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,7.89613270639382,"G enriched","Maturity","Root",1.94641889056875e-05,"up",,,,,,,,,FALSE,,,FALSE,85
+"ASV_230","Proteobacteria","Burkholderiaceae","Pandoraea",FALSE,TRUE,,,,,,,,,,,0.733232546786682,"Root","Maturity",8.96118101914407e-11,FALSE,,,FALSE,86
+"ASV_171","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,23.1365368566572,"G enriched","Podding","Root",4.59923143299661e-10,"up",,,,,,,,,FALSE,,,FALSE,87
+"ASV_31","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.612291490467937,"Rhizosphere","Maturity",3.52911932297784e-06,FALSE,,,FALSE,88
+"ASV_37","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.468003789707655,"Root","All",9.45290432231057e-05,FALSE,,,FALSE,89
+"ASV_330","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.432712319524683,"Rhizosphere","Maturity",0.00592964175351438,FALSE,,,FALSE,90
+"ASV_73","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,5.50570503482973,"G enriched","Maturity","Root,Rhizosphere",0.00534627830299481,"up",,,,,,,,,FALSE,,,FALSE,91
+"ASV_489","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,19.3104438129872,"G enriched","Seedling","Root",1.35634251062809e-06,"up",,,,,,,,,FALSE,,,FALSE,92
+"ASV_430","Proteobacteria","Burkholderiaceae","Cupriavidus",FALSE,TRUE,,,,,,,,,,,0.448614279014201,"Rhizosphere","Maturity",0.0044124059613636,FALSE,,,FALSE,93
+"ASV_752","Proteobacteria","Burkholderiaceae","Cupriavidus",FALSE,TRUE,,,,,,,,,,,0.517915937639239,"Root","Maturity",0.000158302173975023,FALSE,,,FALSE,94
+"ASV_33","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.644790384885227,"Root","All",8.05456765384772e-10,FALSE,,,FALSE,95
+"ASV_35","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.67136937350948,"Root","All",6.01961733155424e-11,FALSE,,,FALSE,96
+"ASV_606","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,21.1727446645892,"G enriched","Podding","Root",1.54495083453615e-08,"up",,,,,,,,,FALSE,,,FALSE,97
+"ASV_235","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.432560042826496,"Root","Maturity",0.00351283163609284,FALSE,,,FALSE,98
+"ASV_240","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.503895490446321,"Root","Maturity",0.000266599386198608,FALSE,,,FALSE,99
+"ASV_495","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.415000224448179,"Root","Maturity",0.00589265616690673,FALSE,,,FALSE,100
+"ASV_85","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.615985180408418,"Rhizosphere","All",1.06132327966101e-07,FALSE,,,FALSE,101
+"ASV_16","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",FALSE,TRUE,,,,,,,,,,,0.732242845309935,"Root","Maturity",8.96118101914407e-11,FALSE,,,FALSE,102
+"ASV_470","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,23.5114796939098,"Healthy enriched","Maturity","Root",2.00912005805471e-12,"down",,,,,,,,,FALSE,,,FALSE,103
+"ASV_648","Proteobacteria","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia",TRUE,FALSE,2.83381633387892,"G enriched","Maturity","Root",0.0377489049536147,"up",,,,,,,,,FALSE,,,FALSE,104
+"ASV_28","Proteobacteria","Oxalobacteraceae","Herbaspirillum",FALSE,TRUE,,,,,,,,,,,0.650872719552447,"Rhizosphere","Maturity",5.06522708542764e-07,TRUE,"BAK40",1,TRUE,105
+"ASV_72","Proteobacteria","Oxalobacteraceae","Herbaspirillum",FALSE,TRUE,,,,,,,,,,,0.648498292923866,"Root","Maturity",1.45778320487893e-07,TRUE,"BAK40",1,TRUE,106
+"ASV_207","Proteobacteria","Oxalobacteraceae","Duganella",TRUE,FALSE,20.3898406221707,"G enriched","Seedling","Root",2.82686165963777e-07,"up",,,,,,,,,TRUE,"BAK40",1,FALSE,107
+"ASV_379","Proteobacteria","Oxalobacteraceae","Duganella",TRUE,FALSE,20.9955369264214,"G enriched","Podding","Root",1.80135397184711e-08,"up",,,,,,,,,TRUE,"BAK40",1,FALSE,108
+"ASV_70","Proteobacteria","Oxalobacteraceae",,FALSE,TRUE,,,,,,,,,,,0.400649553853171,"Root","Maturity",0.00841166616550801,TRUE,"BAK40",1,FALSE,109
+"ASV_599","Proteobacteria","Oxalobacteraceae",,TRUE,FALSE,21.5092435230435,"G enriched","Podding","Root",1.14886847988966e-08,"up",,,,,,,,,TRUE,"BAK40",1,FALSE,110
+"ASV_324","Proteobacteria","Oxalobacteraceae","Duganella",TRUE,FALSE,7.00246379166073,"G enriched","Maturity","Root",0.003619639450918,"up",,,,,,,,,TRUE,"BAK40",1,FALSE,111
+"ASV_684","Proteobacteria","Oxalobacteraceae","Duganella",FALSE,TRUE,,,,,,,,,,,0.480572540532435,"Root","Maturity",0.00066528915636042,TRUE,"BAK40",1,FALSE,112
+"ASV_524","Proteobacteria","Oxalobacteraceae",,TRUE,FALSE,21.8467378479009,"G enriched","Maturity","Root",1.44969294952397e-10,"up",,,,,,,,,TRUE,"BAK40",1,FALSE,113
+"ASV_409","Proteobacteria","Oxalobacteraceae",,FALSE,TRUE,,,,,,,,,,,0.439551019149565,"Root","All",0.000315705590065741,TRUE,"BAK40",1,FALSE,114
+"ASV_523","Proteobacteria","Oxalobacteraceae",,FALSE,TRUE,,,,,,,,,,,0.491091380025635,"Root","Maturity",0.000455600492171518,TRUE,"BAK40",1,FALSE,115
+"ASV_297","Proteobacteria","Alcaligenaceae",,TRUE,FALSE,6.25360439759434,"G enriched","Maturity","Root",0.0176906903429686,"up",,,,,,,,,FALSE,,,FALSE,116
+"ASV_121","Proteobacteria","Alcaligenaceae",,FALSE,TRUE,,,,,,,,,,,0.443941766104869,"Rhizosphere","Maturity",0.0044887491384374,FALSE,,,FALSE,117
+"ASV_197","Proteobacteria","Comamonadaceae",,TRUE,FALSE,9.06249361804409,"G enriched","Podding,Maturity","Root,Rhizosphere",0.000631261987955257,"up",,,,,,,,,FALSE,,,FALSE,118
+"ASV_41","Proteobacteria","Comamonadaceae",,FALSE,TRUE,,,,,,,,,,,0.450974142673662,"Root","Maturity",0.0019464651791492,FALSE,,,FALSE,119
+"ASV_130","Proteobacteria","Comamonadaceae",,TRUE,TRUE,21.4567152613357,"G enriched","Podding","Root",1.14886847988966e-08,"up",,,,,0.43577430972389,"Rhizosphere","Maturity",0.00541766424720821,FALSE,,,FALSE,120
+"ASV_86","Proteobacteria","Comamonadaceae","Delftia",TRUE,TRUE,8.64316104027806,"G enriched","Podding","Rhizosphere",0.0266868572267996,"up",,,,,0.408571192540618,"Root","All",0.00105542577562588,FALSE,,,FALSE,121
+"ASV_333","Proteobacteria","Comamonadaceae",,TRUE,FALSE,23.064224359054,"G enriched","Podding","Root",6.67226847108634e-10,"up",,,,,,,,,FALSE,,,FALSE,122
+"ASV_231","Proteobacteria","Comamonadaceae",,FALSE,TRUE,,,,,,,,,,,0.424059265681252,"Root","Maturity",0.00466079254877149,FALSE,,,FALSE,123
+"ASV_260","Proteobacteria","Comamonadaceae","Acidovorax",TRUE,TRUE,22.2782960975245,"G enriched","Maturity","Root",7.22484650994423e-16,"up",,,,,0.440217942411094,"Rhizosphere","Maturity",0.00468506081249333,FALSE,,,FALSE,124
+"ASV_1030","Proteobacteria","Comamonadaceae",,FALSE,TRUE,,,,,,,,,,,0.445083943858318,"Rhizosphere","Maturity",0.0044887491384374,FALSE,,,FALSE,125
+"ASV_183","Proteobacteria","Comamonadaceae","Pseudorhodoferax",FALSE,TRUE,,,,,,,,,,,0.514284555622337,"Rhizosphere","Maturity",0.000452687149937835,FALSE,,,FALSE,126
+"ASV_61","Proteobacteria","Comamonadaceae","Comamonas",FALSE,TRUE,,,,,,,,,,,0.482552593071404,"Rhizosphere","All",0.000141245615080173,FALSE,,,FALSE,127
+"ASV_829","Proteobacteria","Comamonadaceae","Ramlibacter",FALSE,TRUE,,,,,,,-0.404580675152677,"Root","All",0.0106758948835094,,,,,FALSE,,,FALSE,128
+"ASV_9","Proteobacteria","Comamonadaceae",,TRUE,FALSE,20.6403890448796,"G enriched","Seedling","Root",2.73828650448828e-07,"up",,,,,,,,,FALSE,,,FALSE,129
+"ASV_215","Proteobacteria","Comamonadaceae","Rhizobacter",TRUE,FALSE,7.79631070186809,"G enriched","Maturity","Root",2.55864106252705e-08,"up",,,,,,,,,FALSE,,,FALSE,130
+"ASV_611","Proteobacteria","Rhodocyclaceae","uncultured",FALSE,TRUE,,,,,,,,,,,0.521702100729437,"Root","All",5.38001998085372e-06,FALSE,,,FALSE,131
+"ASV_767","Proteobacteria","Rhodocyclaceae",,FALSE,TRUE,,,,,,,,,,,0.638313340419659,"Root","Maturity",2.31201333541106e-07,FALSE,,,FALSE,132
+"ASV_457","Proteobacteria","Rhodocyclaceae","uncultured",TRUE,TRUE,20.9473307254764,"G enriched","Podding","Root,Rhizosphere",2.50500026063465e-09,"up",,,,,0.423783722077956,"Rhizosphere","All",0.00165432450731361,FALSE,,,FALSE,133
+"ASV_1035","Proteobacteria","Rhodocyclaceae","uncultured",FALSE,TRUE,,,,,,,,,,,0.494955237225759,"Root","All",2.30329713882379e-05,FALSE,,,FALSE,134
+"ASV_225","Proteobacteria","Rhodocyclaceae",,FALSE,TRUE,,,,,,,,,,,0.749661118600682,"Root","All",8.1710265852421e-15,FALSE,,,FALSE,135
+"ASV_438","Proteobacteria","SC-I-84","SC-I-84",TRUE,FALSE,7.43502173570708,"G enriched","Maturity","Rhizosphere",0.0110399950344907,"up",,,,,,,,,FALSE,,,FALSE,136
+"ASV_282","Proteobacteria","Methylophilaceae","Methylophilus",TRUE,FALSE,3.58394414025458,"G enriched","Maturity","Root",0.0321369178374406,"up",,,,,,,,,FALSE,,,FALSE,137
+"ASV_137","Proteobacteria","Methylophilaceae",,FALSE,TRUE,,,,,,,-0.403373433842093,"Root","Maturity",0.0339670598704289,,,,,FALSE,,,FALSE,138
+"ASV_525","Proteobacteria","Rhizobiaceae","Ensifer",TRUE,FALSE,6.88942345540514,"G enriched","Maturity","Root",0.0377489049536147,"up",,,,,,,,,FALSE,,,FALSE,139
+"ASV_93","Proteobacteria","Rhizobiaceae","Shinella",FALSE,TRUE,,,,,,,,,,,0.405770590715823,"Rhizosphere","Maturity",0.0128485060749115,FALSE,,,FALSE,140
+"ASV_83","Proteobacteria","Rhizobiaceae","Ochrobactrum",TRUE,FALSE,3.38447306925338,"G enriched","Maturity","Rhizosphere",0.030083486428919,"up",,,,,,,,,FALSE,,,FALSE,141
+"ASV_143","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,8.49343006789435,"G enriched","Maturity","Root",0.0156876528819339,"up",,,,,,,,,FALSE,,,FALSE,142
+"ASV_169","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,9.75576317952682,"G enriched","Podding","Rhizosphere",0.000105873570364167,"up",,,,,,,,,FALSE,,,FALSE,143
+"ASV_174","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",FALSE,TRUE,,,,,,,,,,,0.450435901404127,"Rhizosphere","Maturity",0.00426666461117484,FALSE,,,FALSE,144
+"ASV_107","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,22.0806538692021,"G enriched","Seedling","Rhizosphere",4.36502125584157e-09,"up",,,,,,,,,FALSE,,,FALSE,145
+"ASV_427","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,20.2641017396911,"G enriched","Seedling","Rhizosphere",6.35826109175384e-07,"up",,,,,,,,,FALSE,,,FALSE,146
+"ASV_36","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",FALSE,TRUE,,,,,,,,,,,0.442066615202354,"Rhizosphere","Maturity",0.0044887491384374,FALSE,,,FALSE,147
+"ASV_499","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,21.2057729976231,"G enriched","Seedling","Root",1.96248596122793e-07,"up",,,,,,,,,FALSE,,,FALSE,148
+"ASV_158","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",FALSE,TRUE,,,,,,,0.411262856670636,"Rhizosphere","All",0.0244776801546211,,,,,FALSE,,,FALSE,149
+"ASV_190","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,TRUE,9.66888979884974,"G enriched","Podding,Maturity","Rhizosphere",0.00222712827164402,"up",,,,,0.669413608310106,"Rhizosphere","Maturity",2.20742295013679e-07,FALSE,,,FALSE,150
+"ASV_208","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,3.23866262836768,"G enriched","Maturity","Root",0.0185268149536691,"up",,,,,,,,,FALSE,,,FALSE,151
+"ASV_695","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,7.57403165055792,"G enriched","Maturity","Root",0.00308877203042621,"up",,,,,,,,,FALSE,,,FALSE,152
+"ASV_1","Proteobacteria","Xanthobacteraceae","Bradyrhizobium",TRUE,FALSE,2.96919095808536,"Healthy enriched","Maturity","Root",6.9554876266129e-09,"down",,,,,,,,,TRUE,"BL06",1,TRUE,153
+"ASV_451","Proteobacteria","Xanthobacteraceae","Rhodopseudomonas",TRUE,FALSE,20.8344353528306,"G enriched","Podding","Root",2.23312326791576e-08,"up",,,,,,,,,FALSE,,,FALSE,154
+"ASV_363","Proteobacteria","Xanthobacteraceae","Pseudolabrys",FALSE,TRUE,,,,,,,-0.413613470888294,"Root","Maturity",0.025332814588792,,,,,FALSE,,,FALSE,155
+"ASV_399","Proteobacteria","Xanthobacteraceae","uncultured",FALSE,TRUE,,,,,,,-0.531922849936384,"Root","Maturity",0.00151832333453318,,,,,FALSE,,,FALSE,156
+"ASV_679","Proteobacteria","Xanthobacteraceae","uncultured",FALSE,TRUE,,,,,,,-0.448846372912727,"Root","Maturity",0.0153071726492427,,,,,FALSE,,,FALSE,157
+"ASV_133","Proteobacteria","Xanthobacteraceae",,TRUE,FALSE,2.58358248908425,"Healthy enriched","Maturity","Root",0.00815623989319571,"down",,,,,,,,,FALSE,,,FALSE,158
+"ASV_278","Proteobacteria","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium",TRUE,FALSE,2.515870766392,"G enriched","Maturity","Root",0.0185268149536691,"up",,,,,,,,,FALSE,,,FALSE,159
+"ASV_875","Proteobacteria","Rhizobiaceae",,TRUE,FALSE,4.34794155884172,"G enriched","Maturity","Root",0.000394639401910908,"up",,,,,,,,,FALSE,,,FALSE,160
+"ASV_939","Proteobacteria","Rhizobiales_Incertae_Sedis","Nordella",TRUE,FALSE,5.70292401657766,"G enriched","Maturity","Root",0.0280058679160272,"up",,,,,,,,,FALSE,,,FALSE,161
+"ASV_1100","Proteobacteria","Devosiaceae","Devosia",TRUE,FALSE,6.03283906266568,"G enriched","Maturity","Root",0.00815623989319571,"up",,,,,,,,,FALSE,,,FALSE,162
+"ASV_125","Proteobacteria","Devosiaceae","Devosia",FALSE,TRUE,,,,,,,,,,,0.895605619957619,"Root","Seedling",0.0405012229746163,FALSE,,,FALSE,163
+"ASV_166","Proteobacteria","Devosiaceae","Devosia",FALSE,TRUE,,,,,,,,,,,0.424095903929131,"Rhizosphere","Maturity",0.00759416350765261,FALSE,,,FALSE,164
+"ASV_504","Proteobacteria","Hyphomicrobiaceae","Hyphomicrobium",TRUE,FALSE,6.56929117531938,"G enriched","Maturity","Root",0.019881607212842,"up",,,,,,,,,FALSE,,,FALSE,165
+"ASV_718","Proteobacteria","Caulobacteraceae","Asticcacaulis",TRUE,FALSE,6.61045727840769,"G enriched","Maturity","Root",0.00529016759159893,"up",,,,,,,,,FALSE,,,FALSE,166
+"ASV_861","Proteobacteria","Caulobacteraceae","Brevundimonas",TRUE,FALSE,4.82302570804024,"G enriched","Maturity","Root",0.0364335627209032,"up",,,,,,,,,FALSE,,,FALSE,167
+"ASV_467","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,TRUE,22.5227811575275,"G enriched","Maturity","Root",3.5702847976486e-11,"up",,,,,0.41372948079857,"Root","All",0.000863998042092763,FALSE,,,FALSE,168
+"ASV_1349","Proteobacteria","Sphingomonadaceae","Novosphingobium",FALSE,TRUE,,,,,,,,,,,0.402238873340148,"Root","All",0.00135686213716024,FALSE,,,FALSE,169
+"ASV_100","Proteobacteria","Sphingomonadaceae","Novosphingobium",FALSE,TRUE,,,,,,,,,,,0.429802548386909,"Root","All",0.00046529987869666,FALSE,,,FALSE,170
+"ASV_241","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,TRUE,21.0434434323592,"G enriched","Podding,Maturity","Root",1.14886847988966e-08,"up",,,,,0.602334320660686,"Root","All",2.36720844674561e-08,FALSE,,,FALSE,171
+"ASV_88","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,TRUE,5.60381139063973,"G enriched","Maturity","Root",0.000136560928272107,"up",,,,,0.443609866865955,"Rhizosphere","Maturity",0.0044887491384374,FALSE,,,FALSE,172
+"ASV_454","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,FALSE,5.87323076643664,"G enriched","Maturity","Root",0.00825385783874905,"up",,,,,,,,,FALSE,,,FALSE,173
+"ASV_744","Proteobacteria","Sphingomonadaceae","Novosphingobium",FALSE,TRUE,,,,,,,,,,,0.465826424431635,"Rhizosphere","Maturity",0.00290701034329047,FALSE,,,FALSE,174
+"ASV_99","Proteobacteria","Sphingomonadaceae","Sphingopyxis",TRUE,FALSE,2.52752480169068,"G enriched","Maturity","Root",1.00557259775832e-05,"up",,,,,,,,,FALSE,,,FALSE,175
+"ASV_676","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,FALSE,7.47896634862633,"G enriched","Maturity","Root",0.000561685888889986,"up",,,,,,,,,FALSE,,,FALSE,176
+"ASV_216","Proteobacteria","Sphingomonadaceae","Novosphingobium",FALSE,TRUE,,,,,,,,,,,0.471096948402908,"Root","Maturity",0.000984594818307529,FALSE,,,FALSE,177
+"ASV_187","Proteobacteria","Sphingomonadaceae","Novosphingobium",TRUE,FALSE,3.73119691611988,"G enriched","Maturity","Root,Rhizosphere",0.0185268149536691,"up",,,,,,,,,TRUE,"BAL75",1,TRUE,178
+"ASV_262","Proteobacteria","Sphingomonadaceae","Sphingobium",FALSE,TRUE,,,,,,,,,,,0.590045920091288,"Root","All",6.04286795937579e-08,TRUE,"BK54",1,TRUE,179
+"ASV_270","Proteobacteria","Sphingomonadaceae","Sphingobium",FALSE,TRUE,,,,,,,,,,,0.45755328483338,"Root","All",0.000156335364592241,FALSE,,,FALSE,180
+"ASV_592","Proteobacteria","Sphingomonadaceae","Sphingobium",TRUE,FALSE,6.53697831282709,"G enriched","Maturity","Root",0.015271210991842,"up",,,,,,,,,FALSE,,,FALSE,181
+"ASV_127","Proteobacteria","Sphingomonadaceae","Sphingobium",FALSE,TRUE,,,,,,,,,,,0.45056664105219,"Rhizosphere","All",0.000607636912275459,FALSE,,,FALSE,182
+"ASV_78","Proteobacteria","Sphingomonadaceae","Sphingomonas",TRUE,FALSE,2.37752277417401,"G enriched","Maturity","Root",3.42698970621634e-06,"up",,,,,,,,,FALSE,,,FALSE,183
+"ASV_131","Proteobacteria","Sphingomonadaceae","Sphingomonas",FALSE,TRUE,,,,,,,,,,,0.489702582224872,"Root","All",3.03081992436039e-05,FALSE,,,FALSE,184
+"ASV_271","Proteobacteria","Sphingomonadaceae","Sphingomonas",FALSE,TRUE,,,,,,,,,,,0.517207241454477,"Rhizosphere","Maturity",0.000452687149937835,FALSE,,,FALSE,185
+"ASV_435","Proteobacteria","Sphingomonadaceae","Sphingomonas",TRUE,FALSE,19.7634158770981,"G enriched","Seedling","Rhizosphere",1.14519968429632e-06,"up",,,,,,,,,FALSE,,,FALSE,186
+"ASV_571","Proteobacteria","Sphingomonadaceae","Sphingomonas",TRUE,TRUE,6.09154521413253,"G enriched","Maturity","Root",0.00815623989319571,"up",0.422071319097091,"Root","Maturity",0.0238518742051436,0.423117536991481,"Root","All",0.000601740640290592,FALSE,,,FALSE,187
+"ASV_195","Proteobacteria","Sphingomonadaceae","Sphingomonas",TRUE,TRUE,5.94299027779598,"G enriched","Maturity","Root",0.0136306963665783,"up",,,,,0.415821998779489,"Root","All",0.000816688293241151,FALSE,,,FALSE,188
+"ASV_431","Proteobacteria","Azospirillaceae","Azospirillum",TRUE,FALSE,20.696950307684,"G enriched","Podding","Root",2.66286733572272e-08,"up",,,,,,,,,FALSE,,,FALSE,189
+"ASV_1481","Proteobacteria","Rhodobacteraceae","Falsirhodobacter",TRUE,FALSE,5.22537089686553,"G enriched","Maturity","Rhizosphere",0.03807701922797,"up",,,,,,,,,FALSE,,,FALSE,190
+"ASV_791","Proteobacteria","Acetobacteraceae","Roseomonas",TRUE,FALSE,4.10290075560421,"G enriched","Maturity","Root",0.0134401863101303,"up",,,,,,,,,FALSE,,,FALSE,191
+"ASV_1122","Proteobacteria","uncultured","uncultured",TRUE,FALSE,4.98643099304434,"G enriched","Maturity","Rhizosphere",0.0455678582511191,"up",,,,,,,,,FALSE,,,FALSE,192
+"ASV_1007","Firmicutes","Clostridiaceae","Clostridium_sensu_stricto_13",TRUE,FALSE,9.34581199200532,"Healthy enriched","Podding","Root",0.00872137857365654,"down",,,,,,,,,FALSE,,,FALSE,193
+"ASV_550","Firmicutes","Clostridiaceae","Clostridium_sensu_stricto_12",FALSE,TRUE,,,,,,,-0.414761622751266,"Root","Maturity",0.025332814588792,,,,,FALSE,,,FALSE,194
+"ASV_624","Firmicutes","Paenibacillaceae","Paenibacillus",TRUE,TRUE,20.6395741538164,"G enriched","Podding","Root",1.54495083453615e-08,"up",,,,,0.484362310011529,"Root","Maturity",0.000579063240249124,FALSE,,,FALSE,195
+"ASV_34","Firmicutes","Streptococcaceae","Lactococcus",TRUE,FALSE,7.12724659831725,"Healthy enriched","Maturity","Root",0.000175413044949832,"down",,,,,,,,,FALSE,,,FALSE,196

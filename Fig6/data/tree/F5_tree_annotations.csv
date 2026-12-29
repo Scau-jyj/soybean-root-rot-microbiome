@@ -1,0 +1,621 @@
+"strain","phylum","class","order","family","genus","species","family_group","fusarium_cat","core12"
+"885Da","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_elkanii","Other families",NA,FALSE
+"899_","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"899_-v2","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"BXYD3","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae",NA,FALSE
+"CCBAU10050","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_daejeonense","Rhizobiaceae",NA,FALSE
+"CCBAU25509","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"CCBAU45436","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Ensifer_fredii","Rhizobiaceae",NA,FALSE
+"CCBAU83666","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_sp.","Rhizobiaceae",NA,FALSE
+"CCBAU85039","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Pararhizobium_giardinii","Rhizobiaceae",NA,FALSE
+"BAF32","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Roseateles","Roseateles_depolymerans","Other families","strong",TRUE
+"CD05","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_sp.","Alcaligenaceae","weak",FALSE
+"CD06","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae","weak",FALSE
+"CD10","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_xyli","Microbacteriaceae",NA,FALSE
+"CD11","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"CD12","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella","Klebsiella_sp.","Enterobacteriaceae",NA,FALSE
+"CFN42","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_etli","Rhizobiaceae",NA,FALSE
+"CN040","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae",NA,FALSE
+"CN041","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Curtobacterium","Curtobacterium_sp.","Microbacteriaceae",NA,FALSE
+"D13","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cepacia","Burkholderiaceae",NA,FALSE
+"DC3000","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_syringae","Pseudomonadaceae",NA,FALSE
+"G009N11","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"G009N12","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","Rhodanobacter_sp.","Other families",NA,FALSE
+"G009N13","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","Rhodanobacter_sp.","Other families",NA,FALSE
+"G009N16","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"G009N2","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"G009N5","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"G009N7","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","Luteimonas_sp.","Xanthomonadaceae","none",FALSE
+"G009W1","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_sacchari","Xanthomonadaceae",NA,FALSE
+"G009W2","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"G011N1","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"BM80","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae","strong",TRUE
+"G011N4","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae","strong",FALSE
+"G011N5","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","Rhodanobacter_sp.","Other families",NA,FALSE
+"G011P1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae","weak",FALSE
+"G011P2","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"GDAAS_10599","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae",NA,FALSE
+"GDAAS_11160","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Novosphingobium_aromaticivorans","Sphingomonadaceae",NA,FALSE
+"GDAAS_11464","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae","weak",FALSE
+"GDAAS_11826","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_mali","Sphingomonadaceae",NA,FALSE
+"GDAAS_12758","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Novosphingobium_lindaniclasticum","Sphingomonadaceae","weak",FALSE
+"GDAAS_13268","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Duganella","Duganella_sp.","Oxalobacteraceae",NA,FALSE
+"GDAAS_14427","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_14623","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae","weak",FALSE
+"GDAAS_14865","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae","weak",FALSE
+"GDAAS_15157","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Massilia_violaceinigra","Oxalobacteraceae",NA,FALSE
+"GDAAS_15191","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"GDAAS_15551","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Herbaspirillum","Herbaspirillum_frisingense","Oxalobacteraceae",NA,FALSE
+"GDAAS_15693","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_azotifigens","Sphingomonadaceae",NA,FALSE
+"GDAAS_15717","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_naasensis","Sphingomonadaceae",NA,FALSE
+"GDAAS_15938","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_16780","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingopyxis","Sphingopyxis_terrae","Sphingomonadaceae",NA,FALSE
+"GDAAS_16953","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_yanoikuyae","Sphingomonadaceae",NA,FALSE
+"GDAAS_17041","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_17301","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"GDAAS_17430","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_roseiflava","Sphingomonadaceae",NA,FALSE
+"GDAAS_3356","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_4401","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_4557","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"GDAAS_5859","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_Sphingomonas","Sphingomonadaceae",NA,FALSE
+"GDAAS_6404","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae",NA,FALSE
+"GDAAS_7111","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"GDAAS_7709","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_polyaromaticivorans","Sphingomonadaceae",NA,FALSE
+"GDAAS_7814","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Novosphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_8253","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"GDAAS_8416","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae","weak",FALSE
+"GDAAS_8791","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Novosphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_8910","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"GDAAS_8974","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_organism","Sphingomonadaceae",NA,FALSE
+"GDAAS_9473","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"GmA01","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_fredii","Rhizobiaceae",NA,FALSE
+"GmA03","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"GmA04","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_hyicus","Other families",NA,FALSE
+"GmA05","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_sp.","Other families",NA,FALSE
+"GmA06","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","uncultured_bacterium","Other families",NA,FALSE
+"GmA07","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"GmC08","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_sp.","Other families",NA,FALSE
+"GmD02","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"GmD03","Firmicutes","Bacilli","Bacillales","Staphylococcaceae","Bacillus","uncultured_bacterium","Other families",NA,FALSE
+"GmD12","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Agrobacterium_radiobacter","Rhizobiaceae",NA,FALSE
+"GmD14","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Ensifer_meliloti","Rhizobiaceae",NA,FALSE
+"GmD15","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_sp.","Rhizobiaceae",NA,FALSE
+"GmD21","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_licheniformis","Bacillaceae",NA,FALSE
+"GmD22","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"GmD23","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Variovorax","Variovorax_boronicumulans","Other families","weak",FALSE
+"GsE02","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"GsE06","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"GsF03","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_fredii","Rhizobiaceae",NA,FALSE
+"GsF04","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_sp.","Rhizobiaceae",NA,FALSE
+"GsF08","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Glutamicibacter","Glutamicibacter_nicotianae","Other families","weak",FALSE
+"GsF12","Firmicutes","Bacilli","Bacillales","Staphylococcaceae","Bacillus","uncultured_bacterium","Other families",NA,FALSE
+"GsH05","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"GsH19","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"GsH22","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Pelomonas","Mitsuaria_sp.","Other families",NA,FALSE
+"GsH23","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_fredii","Rhizobiaceae","weak",FALSE
+"GsH26","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"GsH29","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","uncultured_bacterium","Other families",NA,FALSE
+"GsI06","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae","none",FALSE
+"GsI08","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"GsI09","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"H01","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"H03","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"H06","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"H11","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"H16","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"H18","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"KLY1","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae",NA,FALSE
+"KLY10","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_anthracis","Bacillaceae",NA,FALSE
+"BM4","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae","strong",TRUE
+"KLY12","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"BG73","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae","strong",TRUE
+"KLY15","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae","weak",FALSE
+"KLY16","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","uncultured_bacterium","Xanthomonadaceae",NA,FALSE
+"KLY17","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_polymyxa","Paenibacillaceae",NA,FALSE
+"KLY18","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"KLY19","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_hyicus","Other families",NA,FALSE
+"KLY20","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"KLY22","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae","weak",FALSE
+"KLY23","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sp.","Other families",NA,FALSE
+"KLY24","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"KLY25","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"KLY26","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"KLY27","Proteobacteria","Gammaproteobacteria","Burkholderiales","Rhodocyclaceae","Sulfuritalea","uncultured_bacterium","Other families",NA,FALSE
+"KLY28","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","weak",FALSE
+"KLY29","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"KLY3","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Agrobacterium_radiobacter","Rhizobiaceae",NA,FALSE
+"KLY30","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae","strong",FALSE
+"KLY35","Firmicutes","Bacilli","Bacillales","Bacillaceae","Terribacillus","Terribacillus_goriensis","Bacillaceae",NA,FALSE
+"KLY4","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ochrobactrum","Ochrobactrum_sp.","Rhizobiaceae",NA,FALSE
+"KLY5","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"KLY6","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae","strong",FALSE
+"BL06","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_sp.","Other families","strong",TRUE
+"L-1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","strong",FALSE
+"L-3","Proteobacteria","Alphaproteobacteria","Reyranellales","Reyranellaceae","Reyranella","uncultured_bacterium","Other families","weak",FALSE
+"L-5","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae","none",FALSE
+"L-8","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"LAG12","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LAG24","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_oceanisediminis","Bacillaceae",NA,FALSE
+"LAM6","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LAY11-1","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae",NA,FALSE
+"LAY11-2","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Paenarthrobacter","Arthrobacter_sp.","Other families",NA,FALSE
+"LAY12","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Verticiella","uncultured_bacterium","Alcaligenaceae",NA,FALSE
+"LAY13","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LAY26-1","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"LAY5","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Brevundimonas","Brevundimonas_bullata","Other families",NA,FALSE
+"LAY7","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Brevundimonas","Brevundimonas_bullata","Other families",NA,FALSE
+"LAY8-1","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Escherichia-Shigella","uncultured_bacterium","Enterobacteriaceae",NA,FALSE
+"LAY8-2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"LB02","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"LB05","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"LB06","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","weak",FALSE
+"LB07","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"LB08","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae","weak",FALSE
+"LB09","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"BAW69","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae","strongest",TRUE
+"LB13","Firmicutes","Bacilli","Exiguobacterales","Exiguobacteraceae","Exiguobacterium","Exiguobacterium_sp.","Other families",NA,FALSE
+"LB14","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_licheniformis","Bacillaceae",NA,FALSE
+"LB15","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae","weak",FALSE
+"LB21","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_xyli","Microbacteriaceae",NA,FALSE
+"LB22","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Ideonella","uncultured_bacterium","Other families",NA,FALSE
+"LB23","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LB24","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_sp.","Other families","weak",FALSE
+"LNK187","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae","strong",FALSE
+"LSYX1-1","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Pusillimonas","uncultured_bacterium","Alcaligenaceae",NA,FALSE
+"LSYX1-5","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"LSYX10-4","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX10-5","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX10-6","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LSYX10-7","Actinobacteriota","Actinobacteria","Micrococcales","Dermabacteraceae","Brachybacterium","Kytococcus_aerolatus","Other families",NA,FALSE
+"LSYX10-9","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"LSYX11-1","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Brucella","Brucella_melitensis","Rhizobiaceae","weak",FALSE
+"LSYX11-3","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_thuringiensis","Bacillaceae",NA,FALSE
+"LSYX11-4","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"LSYX11-61","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Alcaligenes","Alcaligenes_faecalis","Alcaligenaceae","weak",FALSE
+"LSYX11-7","Actinobacteriota","Actinobacteria","Frankiales","Acidothermaceae","Acidothermus","uncultured_bacterium","Other families",NA,FALSE
+"LSYX11-8","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LSYX12-2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"LSYX12-3","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_licheniformis","Bacillaceae",NA,FALSE
+"LSYX12-4","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_thuringiensis","Bacillaceae",NA,FALSE
+"LSYX13-2","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_coronafaciens","Pseudomonadaceae",NA,FALSE
+"LSYX13-6","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Paenarthrobacter","Arthrobacter_sp.","Other families",NA,FALSE
+"LSYX13-7","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","uncultured_bacterium","Xanthomonadaceae",NA,FALSE
+"LSYX14-4","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX14-6","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_thuringiensis","Bacillaceae",NA,FALSE
+"LSYX16-2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Roseateles","Roseateles_depolymerans","Other families",NA,FALSE
+"LSYX16-4","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"LSYX16-6","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_sp.","Alcaligenaceae",NA,FALSE
+"LSYX16-8","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Caulobacter","Caulobacter_sp.","Other families",NA,FALSE
+"LSYX17-1","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Alcaligenes","Alcaligenes_faecalis","Alcaligenaceae",NA,FALSE
+"LSYX17-2","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae",NA,FALSE
+"LSYX17-6","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","uncultured","uncultured_bacterium","Other families",NA,FALSE
+"LSYX18-1","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"LSYX19-1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_anthracis","Bacillaceae",NA,FALSE
+"LSYX19-2","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"LSYX19-4","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_panacisoli","Paenibacillaceae","weak",FALSE
+"LSYX19-5","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LSYX19-7","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sp.","Other families",NA,FALSE
+"LSYX19-8","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"LSYX2-2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Ideonella","uncultured_bacterium","Other families",NA,FALSE
+"LSYX2-8","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"LSYX21-3","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"LSYX21-4","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"LSYX21-7","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX3-4","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Rhodanobacter_sp.","Xanthomonadaceae",NA,FALSE
+"LSYX4-2","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"LSYX4-21","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LSYX4-3","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX5-1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_anthracis","Bacillaceae",NA,FALSE
+"LSYX5-2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"LSYX5-3","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"LSYX5-4","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"LSYX5-5","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","Luteimonas_sp.","Xanthomonadaceae",NA,FALSE
+"LSYX5-7","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter_sp.","Other families","weak",FALSE
+"LSYX5-8","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Klebsiella","Klebsiella_quasipneumoniae","Enterobacteriaceae",NA,FALSE
+"LSYX9-2","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"LSYX9-5","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"LSYX9-7","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"LY01","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"LY04","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"LY07","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"LY09","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"LY16","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae",NA,FALSE
+"LY25","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae","none",FALSE
+"LY28","Proteobacteria","Alphaproteobacteria","Acetobacterales","Acetobacteraceae","Roseomonas","Roseomonas_sp.","Other families",NA,FALSE
+"M1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Oceanobacillus","Oceanobacillus_profundus","Bacillaceae","weak",FALSE
+"BAS51","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Paenarthrobacter","Arthrobacter_sp.","Other families","strong",TRUE
+"M3","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"M4","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","bacterium","Bacillaceae","strong",FALSE
+"M5","Proteobacteria","Gammaproteobacteria","Enterobacterales","Erwiniaceae","Siccibacter","Pantoea_sp.","Other families","weak",FALSE
+"M6","Proteobacteria","Gammaproteobacteria","Enterobacterales","Erwiniaceae","Erwinia","[Pantoea]_cedenensis","Other families","weak",FALSE
+"MS02","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae","weak",FALSE
+"MS04","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"MS144_1","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"MS17","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Limnobacter","uncultured_bacterium","Burkholderiaceae","weak",FALSE
+"MS23","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae","weak",FALSE
+"MS28","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"MS30","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","strong",FALSE
+"MS31","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Citrobacter","Citrobacter_sp.","Enterobacteriaceae","none",FALSE
+"MZL01","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae","strong",FALSE
+"BAF29","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae","strong",TRUE
+"BAF30","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae","strong",TRUE
+"BAO23","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Pseudarthrobacter","Arthrobacter_sp.","Other families","strong",TRUE
+"MZL31","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","strong",FALSE
+"NK218","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_thuringiensis","Bacillaceae","weak",FALSE
+"NP10","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae","weak",FALSE
+"NP163","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Agromyces","Agromyces_cerinus","Microbacteriaceae","weak",FALSE
+"NPK112","Actinobacteriota","Actinobacteria","Propionibacteriales","Nocardioidaceae","Aeromicrobium","Aeromicrobium_sp.","Other families","weak",FALSE
+"NPK195","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Escherichia-Shigella","uncultured_bacterium","Enterobacteriaceae",NA,FALSE
+"NPK213","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","weak",FALSE
+"OY001","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","uncultured_bacterium","Xanthomonadaceae",NA,FALSE
+"OY002","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"OY007","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Alcaligenes","Alcaligenes_faecalis","Alcaligenaceae",NA,FALSE
+"OY008","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY009","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sphaericus","Other families",NA,FALSE
+"OY011","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"OY012","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY013","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"OY014","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY015","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sp.","Other families",NA,FALSE
+"OY016","Bacteroidota","Bacteroidia","Sphingobacteriales","env.OPS_17","env.OPS_17","uncultured_bacterium","Other families",NA,FALSE
+"OY017","Proteobacteria","Gammaproteobacteria","Enterobacterales","Erwiniaceae","Pantoea","Pantoea_agglomerans","Other families",NA,FALSE
+"OY018","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae",NA,FALSE
+"OY019","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae",NA,FALSE
+"OY020","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"OY021","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY022","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"OY023","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_coronafaciens","Pseudomonadaceae",NA,FALSE
+"OY024","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae",NA,FALSE
+"OY025","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae","strong",FALSE
+"OY026","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_mycoides","Bacillaceae","strong",FALSE
+"OY027","Cyanobacteria","Cyanobacteriia","Chloroplast","Chloroplast","Chloroplast","Nicotiana_tabacum","Other families",NA,FALSE
+"OY028","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","uncultured_bacterium","Xanthomonadaceae",NA,FALSE
+"OY030","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"OY031","Bacteroidota","Bacteroidia","Sphingobacteriales","env.OPS_17","env.OPS_17","uncultured_bacterium","Other families",NA,FALSE
+"OY032","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY033","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY034","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"OY035","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","uncultured_bacterium","Enterobacteriaceae",NA,FALSE
+"OY036","Actinobacteriota","Actinobacteria","Corynebacteriales","Nocardiaceae","Nocardia","Nocardia_elegans","Other families",NA,FALSE
+"OY037","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae","weak",FALSE
+"OY038","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Asticcacaulis","Asticcacaulis_excentricus","Other families",NA,FALSE
+"OY039","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_sp.","Alcaligenaceae",NA,FALSE
+"OY040","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"OY041","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"OY042","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"OY043","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"OY044","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","weak",FALSE
+"OY045","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"OY046","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"OY047","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Variovorax","uncultured_bacterium","Other families",NA,FALSE
+"OY048","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"OY049","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"OY051","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"OY052","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_sp.","Alcaligenaceae",NA,FALSE
+"OY054","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_schleiferi","Microbacteriaceae",NA,FALSE
+"OY055","Proteobacteria","Gammaproteobacteria","Enterobacterales","Yersiniaceae","Serratia","Serratia_marcescens","Other families","weak",FALSE
+"OY056","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_arboricola","Xanthomonadaceae",NA,FALSE
+"OY057","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_leguminosarum","Rhizobiaceae",NA,FALSE
+"OY058","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_japonicum","Other families",NA,FALSE
+"OY059","Proteobacteria","Gammaproteobacteria","Cellvibrionales","Cellvibrionaceae","Cellvibrio","uncultured_bacterium","Other families","weak",FALSE
+"OY060","Firmicutes","Bacilli","Exiguobacterales","Exiguobacteraceae","Exiguobacterium","Exiguobacterium_sp.","Other families",NA,FALSE
+"OY061","Firmicutes","Bacilli","Exiguobacterales","Exiguobacteraceae","Exiguobacterium","Exiguobacterium_sp.","Other families","weak",FALSE
+"OY062","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae","weak",FALSE
+"OY063","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"OY064","Bacteroidota","Bacteroidia","Flavobacteriales","Flavobacteriaceae","Flavobacterium","Flavobacterium_sp.","Other families",NA,FALSE
+"OY065","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"OY067","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","uncultured_bacterium","Other families",NA,FALSE
+"OY068","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"OY070","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","none",FALSE
+"OY071","Bacteroidota","Bacteroidia","Sphingobacteriales","env.OPS_17","env.OPS_17","uncultured_bacterium","Other families",NA,FALSE
+"OY072","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","uncultured","uncultured_bacterium","Other families",NA,FALSE
+"OY073","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"OY074","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"OY075","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","bacterium","Bacillaceae",NA,FALSE
+"OY076","Firmicutes","Bacilli","Exiguobacterales","Exiguobacteraceae","Exiguobacterium","Exiguobacterium_sp.","Other families",NA,FALSE
+"OY077","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sp.","Other families",NA,FALSE
+"OY078","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","uncultured_bacterium","Pseudomonadaceae",NA,FALSE
+"OY079","Firmicutes","Bacilli","Exiguobacterales","Exiguobacteraceae","Exiguobacterium","Exiguobacterium_sp.","Other families",NA,FALSE
+"OY080","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"OY081","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter_sp.","Other families",NA,FALSE
+"OY083","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"OY084","Bacteroidota","Bacteroidia","Sphingobacteriales","env.OPS_17","env.OPS_17","uncultured_bacterium","Other families",NA,FALSE
+"OY085","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"OY086","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"OY087","Actinobacteriota","Actinobacteria","Corynebacteriales","Mycobacteriaceae","Mycobacterium","Mycobacterium_tuberculosis","Other families",NA,FALSE
+"OY088","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"OY091","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY092","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"OY094","Actinobacteriota","Actinobacteria","Corynebacteriales","Tsukamurellaceae","Tsukamurella","Tsukamurella_sp.","Other families",NA,FALSE
+"OY095","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_fulva","Pseudomonadaceae",NA,FALSE
+"OY097","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"OY099","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY100","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae",NA,FALSE
+"OY104","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cepacia","Burkholderiaceae",NA,FALSE
+"OY108","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY109","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia_solanacearum","Burkholderiaceae",NA,FALSE
+"OY111","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Mucilaginibacter","Mucilaginibacter_sp.","Sphingobacteriaceae",NA,FALSE
+"OY112","Bacteroidota","Bacteroidia","Sphingobacteriales","env.OPS_17","env.OPS_17","uncultured_bacterium","Other families",NA,FALSE
+"OY114","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"OY121","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Mucilaginibacter","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"OY123","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cepacia","Burkholderiaceae",NA,FALSE
+"OY129","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Verticiella","uncultured_bacterium","Alcaligenaceae",NA,FALSE
+"PK216","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Ochrobactrum_pseudogrignonense","Rhizobiaceae",NA,FALSE
+"PK260","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"R20-02","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae",NA,FALSE
+"R20-04","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","uncultured_bacterium","Bacillaceae",NA,FALSE
+"R20-101","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_fusiformis","Other families",NA,FALSE
+"R20-106","Proteobacteria","Alphaproteobacteria","Acetobacterales","Acetobacteraceae","Roseomonas","Roseomonas_cervicalis","Other families",NA,FALSE
+"R20-112","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Aureimonas","Aureimonas_sp.","Rhizobiaceae",NA,FALSE
+"R20-113","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_thuringiensis","Bacillaceae",NA,FALSE
+"R20-115","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Stenotrophomonas","Stenotrophomonas_maltophilia","Xanthomonadaceae",NA,FALSE
+"R20-120","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"R20-13","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","Chitinophaga_sp.","Other families",NA,FALSE
+"R20-23","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae","none",FALSE
+"R20-25","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae",NA,FALSE
+"R20-27","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"R20-29","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"R20-30","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_aeruginosa","Pseudomonadaceae",NA,FALSE
+"R21-01","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Brevundimonas","Brevundimonas_sp.","Other families",NA,FALSE
+"R21-02","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"R21-06","Proteobacteria","Alphaproteobacteria","Acetobacterales","Acetobacteraceae","Roseomonas","Roseomonas_sp.","Other families",NA,FALSE
+"R21-10","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"R21-11","Bacteroidota","Bacteroidia","Flavobacteriales","Flavobacteriaceae","Flavobacterium","uncultured_bacterium","Other families",NA,FALSE
+"R21-13","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"R21-15","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingomonas","Sphingomonas_sp.","Sphingomonadaceae","weak",FALSE
+"R2A_1","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae",NA,FALSE
+"R2A_10","Proteobacteria","Alphaproteobacteria","Rhizobiales","Labraceae","Labrys","Labrys_sp.","Other families","weak",FALSE
+"R2A_12","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae",NA,FALSE
+"R2A_14","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","Chitinophaga_polysaccharea","Other families",NA,FALSE
+"R2A_15","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"R2A_16","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"R2A_17","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"R2A_19","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"R2A_2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"R2A_20","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","Chitinophaga_polysaccharea","Other families",NA,FALSE
+"R2A_21","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"R2A_22","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families",NA,FALSE
+"R2A_23","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families","none",FALSE
+"R2A_26","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"R2A_27","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"R2A_30","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"R2A_33","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families",NA,FALSE
+"R2A_34","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families",NA,FALSE
+"R2A_36","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Mucilaginibacter","Mucilaginibacter_sp.","Sphingobacteriaceae",NA,FALSE
+"R2A_38","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"R2A_39","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families","none",FALSE
+"R2A_4","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae",NA,FALSE
+"R2A_5","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"R2A_6","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae",NA,FALSE
+"R2A_7","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae","weak",FALSE
+"R2A_9","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","Chitinophaga_polysaccharea","Other families",NA,FALSE
+"RS12","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae",NA,FALSE
+"RS14","Proteobacteria","Alphaproteobacteria","Rhizobiales","KF-JG30-B3","KF-JG30-B3","uncultured_bacterium","Other families",NA,FALSE
+"RS16","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_insolitus","Alcaligenaceae","strong",FALSE
+"RS19","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"RS2011","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_meliloti","Rhizobiaceae",NA,FALSE
+"RS21","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"RS23","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae","weak",FALSE
+"RS24","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"RS25","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_azotoformans","Pseudomonadaceae","weak",FALSE
+"RS26","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"RS3","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Achromobacter","Achromobacter_sp.","Alcaligenaceae",NA,FALSE
+"RS31","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_soli","Enterobacteriaceae",NA,FALSE
+"RS34","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"RS35","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"RS37","Proteobacteria","Gammaproteobacteria","Burkholderiales","Alcaligenaceae","Candidatus_Kinetoplastibacterium","uncultured_bacterium","Alcaligenaceae",NA,FALSE
+"RS38","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"RS40","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"RS42","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"RS46","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"RS51","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"RS52","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"RS53","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"RS54","Bacteroidota","Bacteroidia","Cytophagales","Spirosomaceae","Dyadobacter","Dyadobacter_fermentans","Other families",NA,FALSE
+"RS56","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"RS59","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_etli","Rhizobiaceae",NA,FALSE
+"RS6","Bacteroidota","Bacteroidia","Cytophagales","Spirosomaceae","Dyadobacter","Dyadobacter_sp.","Other families","strong",FALSE
+"RS60","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","Novosphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"RS61","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Phyllobacterium","Phyllobacterium_brassicacearum","Rhizobiaceae",NA,FALSE
+"RS62","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Cohnella","uncultured_Microbacterium","Paenibacillaceae",NA,FALSE
+"RS64","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"RS65","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"RS69","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Agromyces","Agromyces_cerinus","Microbacteriaceae",NA,FALSE
+"RS72","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","uncultured_bacterium","Burkholderiaceae","weak",FALSE
+"RS73","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"RS74","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"RS76","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","uncultured_bacterium","Other families","weak",FALSE
+"RS77","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Duganella_sp.","Oxalobacteraceae","strong",FALSE
+"RS78","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Shinella","Shinella_yambaruensis","Rhizobiaceae",NA,FALSE
+"RS80","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Ensifer_adhaerens","Rhizobiaceae",NA,FALSE
+"RS82","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"RS86","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Variovorax","Variovorax_sp.","Other families",NA,FALSE
+"RS87","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Ensifer_adhaerens","Rhizobiaceae",NA,FALSE
+"RS88","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"RS89","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_meliloti","Rhizobiaceae",NA,FALSE
+"RS90","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Ensifer","Sinorhizobium_meliloti","Rhizobiaceae",NA,FALSE
+"S20-07","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"S20-09","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"S20-10","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_fusiformis","Other families",NA,FALSE
+"S20-101","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","uncultured_bacterium","Bacillaceae",NA,FALSE
+"S20-103","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Paenarthrobacter","Arthrobacter_sp.","Other families",NA,FALSE
+"S20-113","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"S20-119","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Arthrobacter","uncultured_bacterium","Other families",NA,FALSE
+"S20-14","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"S20-16","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_fusiformis","Other families",NA,FALSE
+"S20-17","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_phage","Other families",NA,FALSE
+"S20-19","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae",NA,FALSE
+"S20-20","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_miluonense","Rhizobiaceae",NA,FALSE
+"S20-24","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_coronafaciens","Pseudomonadaceae",NA,FALSE
+"S20-28","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Aureimonas","Aureimonas_sp.","Rhizobiaceae",NA,FALSE
+"S20-34","Firmicutes","Bacilli","Bacillales","Planococcaceae","Lysinibacillus","Lysinibacillus_sp.","Other families",NA,FALSE
+"S20-41","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","uncultured_bacterium","Other families",NA,FALSE
+"S20-52","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"S20-53","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium_takakiae","Other families",NA,FALSE
+"S20-54","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"SH01","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"SH02","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae","none",FALSE
+"SH05","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"SH06","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_drentensis","Bacillaceae",NA,FALSE
+"SH07","Proteobacteria","Gammaproteobacteria","Enterobacterales","Erwiniaceae","Pantoea","Pantoea_sp.","Other families",NA,FALSE
+"SH08","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"SH09","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae",NA,FALSE
+"SH10","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","bacterium","Bacillaceae",NA,FALSE
+"SH12","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"SH14","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"SH25","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"SH27","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","Paenibacillus_sp.","Paenibacillaceae",NA,FALSE
+"SH30","Firmicutes","Bacilli","Lactobacillales","Listeriaceae","Listeria","Listeria_ivanovii","Other families",NA,FALSE
+"SH38","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_putida","Pseudomonadaceae",NA,FALSE
+"SH42","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"SY049_","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sporothermodurans","Bacillaceae",NA,FALSE
+"TSA_1","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_capitis","Other families",NA,FALSE
+"TSA_12","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","weak",FALSE
+"TSA_14","Firmicutes","Bacilli","Bacillales","Bacillaceae","Fictibacillus","Fictibacillus_phosphorivorans","Bacillaceae",NA,FALSE
+"TSA_15","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"TSA_18","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_cereus","Bacillaceae","none",FALSE
+"TSA_2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Pelomonas","uncultured_bacterium","Other families",NA,FALSE
+"TSA_20","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_alcaligenes","Pseudomonadaceae",NA,FALSE
+"TSA_22","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"TSA_24","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"TSA_26","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae",NA,FALSE
+"TSA_29","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_anthracis","Bacillaceae",NA,FALSE
+"TSA_32","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","Sphingobacterium_sp.","Sphingobacteriaceae","weak",FALSE
+"TSA_36","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter_sp.","Other families",NA,FALSE
+"TSA_37","Actinobacteriota","Actinobacteria","Corynebacteriales","Mycobacteriaceae","Mycobacterium","Mycobacterium_sp.","Other families",NA,FALSE
+"TSA_4","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_epidermidis","Other families",NA,FALSE
+"TSA_40","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"TSA_42","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Noviherbaspirillum","Noviherbaspirillum_malthae","Oxalobacteraceae","none",FALSE
+"TSA_45","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_japonicum","Other families",NA,FALSE
+"TSA_5","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_capitis","Other families",NA,FALSE
+"TSA_6","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_alcaligenes","Pseudomonadaceae",NA,FALSE
+"TSA_8","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium_sp.","Other families",NA,FALSE
+"TSB_10","Bacteroidota","Bacteroidia","Chitinophagales","Chitinophagaceae","Chitinophaga","Chitinophaga_polysaccharea","Other families",NA,FALSE
+"TSB_12","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"TSB_14","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_pumilus","Bacillaceae",NA,FALSE
+"TSB_14_1","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_pumilus","Bacillaceae",NA,FALSE
+"TSB_14_2","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_pumilus","Bacillaceae",NA,FALSE
+"TSB_15","Actinobacteriota","Actinobacteria","Streptomycetales","Streptomycetaceae","Kitasatospora","Kitasatospora_sp.","Other families",NA,FALSE
+"TSB_19","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae",NA,FALSE
+"TSB_2","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"TSB_20","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"TSB_26","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cenocepacia","Burkholderiaceae",NA,FALSE
+"TSB_29","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"TSB_30","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families",NA,FALSE
+"TSB_31","Actinobacteriota","Actinobacteria","Streptomycetales","Streptomycetaceae","Streptomyces","uncultured_bacterium","Other families",NA,FALSE
+"TSB_33","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia_sp.","Burkholderiaceae",NA,FALSE
+"TSB_34","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Mucilaginibacter","Mucilaginibacter_sp.","Sphingobacteriaceae",NA,FALSE
+"TSB_35","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Dyella","Dyella_sp.","Other families",NA,FALSE
+"TSB_36","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"TSB_5","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"TSB_6","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"TSB_7","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"TSB_8","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Leifsonia","Leifsonia_sp.","Microbacteriaceae",NA,FALSE
+"TSB_9","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"USDA110","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"YSD23","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Agromyces","Agromyces_ramosus","Microbacteriaceae","strong",FALSE
+"Z-12","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae","weak",FALSE
+"Z-13","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae","none",FALSE
+"Z-14","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_cepacia","Burkholderiaceae","none",FALSE
+"Z-3","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae","weak",FALSE
+"BAF31","Firmicutes","Bacilli","Brevibacillales","Brevibacillaceae","Brevibacillus","Brevibacillus_brevis","Other families","weak",TRUE
+"Z-6","Bacteroidota","Bacteroidia","Sphingobacteriales","Sphingobacteriaceae","Sphingobacterium","uncultured_bacterium","Sphingobacteriaceae","weak",FALSE
+"Z-9","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","none",FALSE
+"htx05","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_phage","Other families",NA,FALSE
+"htx06","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Xanthomonas","Xanthomonas_axonopodis","Xanthomonadaceae",NA,FALSE
+"htx07","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_sp.","Rhizobiaceae",NA,FALSE
+"htx08","Firmicutes","Bacilli","Staphylococcales","Staphylococcaceae","Staphylococcus","Staphylococcus_phage","Other families",NA,FALSE
+"htx09","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Moraxellaceae","Acinetobacter","Acinetobacter_sp.","Other families",NA,FALSE
+"htx10","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae","weak",FALSE
+"htx12","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia_solanacearum","Burkholderiaceae",NA,FALSE
+"htx13","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Citrobacter","Citrobacter_sp.","Enterobacteriaceae",NA,FALSE
+"htx15","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Burkholderia_sp.","Burkholderiaceae",NA,FALSE
+"htx16","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","Rhizobium_leguminosarum","Rhizobiaceae",NA,FALSE
+"htx18","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"htx19","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Sphingobium","Sphingobium_sp.","Sphingomonadaceae",NA,FALSE
+"htx21","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Sinomonas","Sinomonas_sp.","Other families",NA,FALSE
+"htx22","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Kluyvera","Phytobacter_ursingii","Enterobacteriaceae",NA,FALSE
+"htx23","Actinobacteriota","Actinobacteria","Corynebacteriales","Mycobacteriaceae","Mycobacterium","Mycobacterium_chlorophenolicum","Other families",NA,FALSE
+"htx26","Firmicutes","Bacilli","Paenibacillales","Paenibacillaceae","Paenibacillus","uncultured_bacterium","Paenibacillaceae",NA,FALSE
+"htx29","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"htx30","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","weak",FALSE
+"htx31","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"htx34","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Citrobacter","Citrobacter_freundii","Enterobacteriaceae",NA,FALSE
+"htx36","Bacteroidota","Bacteroidia","Flavobacteriales","Weeksellaceae","Chryseobacterium","Chryseobacterium_sp.","Other families",NA,FALSE
+"htx38","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"htx39","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","uncultured_bacterium","Enterobacteriaceae",NA,FALSE
+"htx42","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Leptothrix","uncultured_bacterium","Other families",NA,FALSE
+"htx45","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"htx46","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"htx47","Proteobacteria","Alphaproteobacteria","Rhizobiales","Xanthobacteraceae","Bradyrhizobium","Bradyrhizobium_japonicum","Other families",NA,FALSE
+"htx48","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"htx50","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Xanthomonadaceae","Luteimonas","uncultured_bacterium","Xanthomonadaceae",NA,FALSE
+"mjy01","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Burkholderia-Caballeronia-Paraburkholderia","Paraburkholderia_sp.","Burkholderiaceae",NA,FALSE
+"mjy02","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae",NA,FALSE
+"mjy05","Proteobacteria","Gammaproteobacteria","Burkholderiales","Comamonadaceae","Pelomonas","Mitsuaria_sp.","Other families",NA,FALSE
+"mjy06","Proteobacteria","Alphaproteobacteria","Sphingomonadales","Sphingomonadaceae","Novosphingobium","uncultured_bacterium","Sphingomonadaceae",NA,FALSE
+"mjy07","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sp.","Bacillaceae",NA,FALSE
+"mjy09","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"mjy10","Bacteroidota","Bacteroidia","Flavobacteriales","Flavobacteriaceae","Flavobacterium","Flavobacterium_sp.","Other families",NA,FALSE
+"mjy11","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Janthinobacterium_sp.","Oxalobacteraceae",NA,FALSE
+"mjy14","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Janthinobacterium_sp.","Oxalobacteraceae",NA,FALSE
+"mjy15","Proteobacteria","Alphaproteobacteria","Caulobacterales","Caulobacteraceae","Brevundimonas","Brevundimonas_vesicularis","Other families",NA,FALSE
+"mjy19","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Janthinobacterium_sp.","Oxalobacteraceae",NA,FALSE
+"mjy22","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_cloacae","Enterobacteriaceae",NA,FALSE
+"mjy23","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Janthinobacterium_sp.","Oxalobacteraceae",NA,FALSE
+"mjy27","Actinobacteriota","Actinobacteria","Micrococcales","Micrococcaceae","Paenarthrobacter","Arthrobacter_sp.","Other families",NA,FALSE
+"mjy33","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","uncultured_bacterium","Oxalobacteraceae",NA,FALSE
+"mjy35","Proteobacteria","Gammaproteobacteria","Burkholderiales","Oxalobacteraceae","Massilia","Duganella_sp.","Oxalobacteraceae","none",FALSE
+"sy017-1_","Proteobacteria","Alphaproteobacteria","Acetobacterales","Acetobacteraceae","Roseomonas","Roseomonas_sp.","Other families",NA,FALSE
+"sy017-1_-v2","Proteobacteria","Alphaproteobacteria","Acetobacterales","Acetobacteraceae","Roseomonas","Roseomonas_sp.","Other families",NA,FALSE
+"sy021_","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Curtobacterium","Curtobacterium_sp.","Microbacteriaceae",NA,FALSE
+"sy021_-v2","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Curtobacterium","Curtobacterium_sp.","Microbacteriaceae",NA,FALSE
+"sy024-1_","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"sy046_","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"sy048_","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","Rhodanobacter_sp.","Other families",NA,FALSE
+"sy048_-v2","Proteobacteria","Gammaproteobacteria","Xanthomonadales","Rhodanobacteraceae","Rhodanobacter","Rhodanobacter_sp.","Other families",NA,FALSE
+"sy049_","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_sporothermodurans","Bacillaceae",NA,FALSE
+"sy056_","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_megaterium","Bacillaceae",NA,FALSE
+"sy059_","Firmicutes","Bacilli","Bacillales","Bacillaceae","Terribacillus","Terribacillus_goriensis","Bacillaceae",NA,FALSE
+"yb217","Proteobacteria","Alphaproteobacteria","Rhizobiales","Rhizobiaceae","Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium","uncultured_bacterium","Rhizobiaceae",NA,FALSE
+"yb223","Actinobacteriota","Actinobacteria","Corynebacteriales","Nocardiaceae","Rhodococcus","Rhodococcus_sp.","Other families","strong",FALSE
+"yb231","Actinobacteriota","Actinobacteria","Micrococcales","Microbacteriaceae","Microbacterium","Microbacterium_sp.","Microbacteriaceae",NA,FALSE
+"yb241","Firmicutes","Bacilli","Bacillales","Bacillaceae","Bacillus","Bacillus_subtilis","Bacillaceae",NA,FALSE
+"yb242","Proteobacteria","Gammaproteobacteria","Pseudomonadales","Pseudomonadaceae","Pseudomonas","Pseudomonas_sp.","Pseudomonadaceae",NA,FALSE
+"yb247","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","weak",FALSE
+"yb252","Proteobacteria","Gammaproteobacteria","Burkholderiales","Burkholderiaceae","Ralstonia","Ralstonia_solanacearum","Burkholderiaceae",NA,FALSE
+"yb254","Proteobacteria","Gammaproteobacteria","Enterobacterales","Enterobacteriaceae","Enterobacter","Enterobacter_hormaechei","Enterobacteriaceae","weak",FALSE
+"LB03","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","weak",FALSE
+"RS20","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"RS5","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"RS57","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"RS71","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"S20-42","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX10-1","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX10-3","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX10-8","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX11-21","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX13-1","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX14-2","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LSYX14-3","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"htx44","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"htx03","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"htx20","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"htx32","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"htx35","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"sy033-2_","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"sy033-2_-v2","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"LAM7","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"KLY31","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"KLY13","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"KLY21","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"G009W3","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY006","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY029","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY050","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY053","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY098","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"OY116","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE
+"PK243","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","weak",FALSE
+"PK167","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","weak",FALSE
+"OY082","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified","Unclassified",NA,FALSE

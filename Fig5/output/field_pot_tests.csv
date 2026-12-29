@@ -1,0 +1,7 @@
+"trait","trait_label","method","shapiro_p","bartlett_p","overall_stat","overall_p"
+"height_cm","Plant height (cm)","ANOVA + Tukey HSD",0.156,0.103,3.308,0.00082
+"root_length_cm","Root length (cm)","Kruskal-Wallis + Dunn (BH)",0.0634,0.00254,74.66,5.55e-12
+"nodule_no","Nodule number","ANOVA + Tukey HSD",0.546,0.572,5.572,8.96e-07
+"fresh_weight_g","Fresh weight (g)","ANOVA + Tukey HSD",0.606,0.11,3.125,0.00142
+"spad_mean","SPAD","Kruskal-Wallis + Dunn (BH)",0.000139,0.00297,15.41,0.118
+"disease_grade","Disease grade","Kruskal-Wallis + Dunn (BH)",5.66e-12,3.79e-14,49.66,3.09e-07
