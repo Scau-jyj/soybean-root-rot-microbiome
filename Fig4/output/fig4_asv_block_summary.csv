@@ -1,0 +1,17 @@
+"Pathogen","Compartment","Stage block","n","m","N_pairs","N_ASV"
+"Athelia","Rhizosphere","Seedling",11,336,0,0
+"Athelia","Rhizosphere","Podding",9,470,0,0
+"Athelia","Rhizosphere","Maturity",71,1265,44,44
+"Athelia","Rhizosphere","All",91,1312,27,27
+"Athelia","Root","Seedling",11,210,1,1
+"Athelia","Root","Podding",9,200,0,0
+"Athelia","Root","Maturity",72,998,58,58
+"Athelia","Root","All",92,1001,53,53
+"Fusarium","Rhizosphere","Seedling",11,336,0,0
+"Fusarium","Rhizosphere","Podding",9,470,0,0
+"Fusarium","Rhizosphere","Maturity",71,1265,0,0
+"Fusarium","Rhizosphere","All",91,1312,3,3
+"Fusarium","Root","Seedling",11,210,0,0
+"Fusarium","Root","Podding",9,200,0,0
+"Fusarium","Root","Maturity",72,998,14,14
+"Fusarium","Root","All",92,1001,5,5
